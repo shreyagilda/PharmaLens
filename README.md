@@ -119,4 +119,4 @@ The access workspace uses `data/access_research.sqlite3` by default. Set `PHARMA
 Install backend dependencies with `pip install -r requirements.txt`, then run `uvicorn backend.app.main:app --reload` from the repository root. In another terminal, run `cd frontend && npm install && npm run dev`. The Vite development server proxies `/api` to the backend (see `vite.config.ts`).
 
 ### Verification
-Run `python -m pytest tests -q` from the repository root. Run `cd frontend && npm run typecheck && npm run build` to verify the frontend. Only publish test counts and build claims that you have run successfully in your environment.
+Run `python -m pytest tests -q` from the repository root. Run `cd frontend && npm run typecheck && npm run build` to verify the frontend.
