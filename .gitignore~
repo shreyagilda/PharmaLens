@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+frontend/dist/
+
+# Local database
+*.duckdb
+*.wal
+
+# Generated reports
+reports/*.pdf
+reports/*.xlsx
+
+# OS/editor
+.DS_Store
+.vscode/

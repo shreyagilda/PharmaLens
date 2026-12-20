@@ -1,0 +1,1201 @@
+month,brand,company,region_id,units,sales_usd,new_patient_starts
+2023-01-01,Zentara,Aurelis Pharma (sponsor),1,1125,3261322.35,129
+2023-01-01,Zentara,Aurelis Pharma (sponsor),2,696,2030019.03,70
+2023-01-01,Zentara,Aurelis Pharma (sponsor),3,1179,3486865.93,166
+2023-01-01,Zentara,Aurelis Pharma (sponsor),4,1035,2938607.45,123
+2023-01-01,Zentara,Aurelis Pharma (sponsor),5,325,953990.92,35
+2023-01-01,Zentara,Aurelis Pharma (sponsor),6,1414,4076383.98,196
+2023-01-01,Zentara,Aurelis Pharma (sponsor),7,1190,3421614.54,188
+2023-01-01,Zentara,Aurelis Pharma (sponsor),8,1126,3291680.49,124
+2023-01-01,Zentara,Aurelis Pharma (sponsor),9,345,984108.69,38
+2023-01-01,Zentara,Aurelis Pharma (sponsor),10,757,2195432.88,107
+2023-02-01,Zentara,Aurelis Pharma (sponsor),1,1215,3503721.58,126
+2023-02-01,Zentara,Aurelis Pharma (sponsor),2,772,2246401.77,114
+2023-02-01,Zentara,Aurelis Pharma (sponsor),3,1276,3737145.29,200
+2023-02-01,Zentara,Aurelis Pharma (sponsor),4,1041,3007635.35,162
+2023-02-01,Zentara,Aurelis Pharma (sponsor),5,353,1021719.75,35
+2023-02-01,Zentara,Aurelis Pharma (sponsor),6,1432,4203748.63,181
+2023-02-01,Zentara,Aurelis Pharma (sponsor),7,1132,3270280.44,130
+2023-02-01,Zentara,Aurelis Pharma (sponsor),8,1108,3248572.6,141
+2023-02-01,Zentara,Aurelis Pharma (sponsor),9,362,1046679.44,49
+2023-02-01,Zentara,Aurelis Pharma (sponsor),10,806,2385954.54,100
+2023-03-01,Zentara,Aurelis Pharma (sponsor),1,1259,3643572.43,198
+2023-03-01,Zentara,Aurelis Pharma (sponsor),2,783,2272073.5,87
+2023-03-01,Zentara,Aurelis Pharma (sponsor),3,1236,3612439.23,171
+2023-03-01,Zentara,Aurelis Pharma (sponsor),4,1098,3186269.9,141
+2023-03-01,Zentara,Aurelis Pharma (sponsor),5,352,1032606.03,48
+2023-03-01,Zentara,Aurelis Pharma (sponsor),6,1430,4131916.07,200
+2023-03-01,Zentara,Aurelis Pharma (sponsor),7,1180,3434645.12,154
+2023-03-01,Zentara,Aurelis Pharma (sponsor),8,1154,3315579.08,183
+2023-03-01,Zentara,Aurelis Pharma (sponsor),9,370,1079830.51,44
+2023-03-01,Zentara,Aurelis Pharma (sponsor),10,814,2394184.27,91
+2023-04-01,Zentara,Aurelis Pharma (sponsor),1,1209,3578479.19,163
+2023-04-01,Zentara,Aurelis Pharma (sponsor),2,772,2205978.55,88
+2023-04-01,Zentara,Aurelis Pharma (sponsor),3,1295,3784630.23,139
+2023-04-01,Zentara,Aurelis Pharma (sponsor),4,1029,3026389.01,136
+2023-04-01,Zentara,Aurelis Pharma (sponsor),5,338,986480.75,36
+2023-04-01,Zentara,Aurelis Pharma (sponsor),6,1519,4357878.63,161
+2023-04-01,Zentara,Aurelis Pharma (sponsor),7,1204,3454925.31,126
+2023-04-01,Zentara,Aurelis Pharma (sponsor),8,1277,3747595.49,138
+2023-04-01,Zentara,Aurelis Pharma (sponsor),9,389,1115454.58,57
+2023-04-01,Zentara,Aurelis Pharma (sponsor),10,766,2207312.57,92
+2023-05-01,Zentara,Aurelis Pharma (sponsor),1,1195,3519596.95,141
+2023-05-01,Zentara,Aurelis Pharma (sponsor),2,822,2384228.89,109
+2023-05-01,Zentara,Aurelis Pharma (sponsor),3,1334,3811951.84,172
+2023-05-01,Zentara,Aurelis Pharma (sponsor),4,1110,3252256.42,158
+2023-05-01,Zentara,Aurelis Pharma (sponsor),5,318,916459.65,48
+2023-05-01,Zentara,Aurelis Pharma (sponsor),6,1519,4369760.08,170
+2023-05-01,Zentara,Aurelis Pharma (sponsor),7,1128,3281266.36,170
+2023-05-01,Zentara,Aurelis Pharma (sponsor),8,1279,3738724.91,128
+2023-05-01,Zentara,Aurelis Pharma (sponsor),9,382,1105876.97,55
+2023-05-01,Zentara,Aurelis Pharma (sponsor),10,800,2335764.95,96
+2023-06-01,Zentara,Aurelis Pharma (sponsor),1,1248,3650176.34,141
+2023-06-01,Zentara,Aurelis Pharma (sponsor),2,741,2138247.09,78
+2023-06-01,Zentara,Aurelis Pharma (sponsor),3,1448,4202022.27,225
+2023-06-01,Zentara,Aurelis Pharma (sponsor),4,1120,3197050.89,148
+2023-06-01,Zentara,Aurelis Pharma (sponsor),5,334,979807.16,46
+2023-06-01,Zentara,Aurelis Pharma (sponsor),6,1482,4299232.93,227
+2023-06-01,Zentara,Aurelis Pharma (sponsor),7,1180,3410123.78,153
+2023-06-01,Zentara,Aurelis Pharma (sponsor),8,1207,3520416.3,164
+2023-06-01,Zentara,Aurelis Pharma (sponsor),9,382,1095251.43,49
+2023-06-01,Zentara,Aurelis Pharma (sponsor),10,733,2128420.12,96
+2023-07-01,Zentara,Aurelis Pharma (sponsor),1,1200,3498794.93,150
+2023-07-01,Zentara,Aurelis Pharma (sponsor),2,791,2278640.17,86
+2023-07-01,Zentara,Aurelis Pharma (sponsor),3,1321,3839474.11,142
+2023-07-01,Zentara,Aurelis Pharma (sponsor),4,1119,3194910.46,137
+2023-07-01,Zentara,Aurelis Pharma (sponsor),5,334,957816.88,37
+2023-07-01,Zentara,Aurelis Pharma (sponsor),6,1484,4357298.08,212
+2023-07-01,Zentara,Aurelis Pharma (sponsor),7,1180,3452475.33,175
+2023-07-01,Zentara,Aurelis Pharma (sponsor),8,1286,3710552.4,141
+2023-07-01,Zentara,Aurelis Pharma (sponsor),9,371,1091960.98,46
+2023-07-01,Zentara,Aurelis Pharma (sponsor),10,834,2451591.97,127
+2023-08-01,Zentara,Aurelis Pharma (sponsor),1,1190,3432118.87,140
+2023-08-01,Zentara,Aurelis Pharma (sponsor),2,750,2196646.39,81
+2023-08-01,Zentara,Aurelis Pharma (sponsor),3,1266,3652134.48,135
+2023-08-01,Zentara,Aurelis Pharma (sponsor),4,1066,3046306.61,134
+2023-08-01,Zentara,Aurelis Pharma (sponsor),5,323,958246.94,37
+2023-08-01,Zentara,Aurelis Pharma (sponsor),6,1494,4327937.37,235
+2023-08-01,Zentara,Aurelis Pharma (sponsor),7,1153,3321125.29,159
+2023-08-01,Zentara,Aurelis Pharma (sponsor),8,1249,3625784.23,195
+2023-08-01,Zentara,Aurelis Pharma (sponsor),9,375,1076707.34,42
+2023-08-01,Zentara,Aurelis Pharma (sponsor),10,752,2181082.46,103
+2023-09-01,Zentara,Aurelis Pharma (sponsor),1,1249,3598825.67,188
+2023-09-01,Zentara,Aurelis Pharma (sponsor),2,793,2325726.2,119
+2023-09-01,Zentara,Aurelis Pharma (sponsor),3,1349,3873008.52,190
+2023-09-01,Zentara,Aurelis Pharma (sponsor),4,1079,3137187.56,153
+2023-09-01,Zentara,Aurelis Pharma (sponsor),5,347,997176.0,44
+2023-09-01,Zentara,Aurelis Pharma (sponsor),6,1418,4060084.42,212
+2023-09-01,Zentara,Aurelis Pharma (sponsor),7,1199,3464248.69,170
+2023-09-01,Zentara,Aurelis Pharma (sponsor),8,1208,3544719.16,154
+2023-09-01,Zentara,Aurelis Pharma (sponsor),9,370,1064768.35,46
+2023-09-01,Zentara,Aurelis Pharma (sponsor),10,778,2233630.51,115
+2023-10-01,Zentara,Aurelis Pharma (sponsor),1,1196,3456332.07,133
+2023-10-01,Zentara,Aurelis Pharma (sponsor),2,794,2265714.82,126
+2023-10-01,Zentara,Aurelis Pharma (sponsor),3,1347,3933855.78,164
+2023-10-01,Zentara,Aurelis Pharma (sponsor),4,1174,3374014.0,156
+2023-10-01,Zentara,Aurelis Pharma (sponsor),5,342,969711.47,43
+2023-10-01,Zentara,Aurelis Pharma (sponsor),6,1547,4445130.07,198
+2023-10-01,Zentara,Aurelis Pharma (sponsor),7,1181,3404047.87,136
+2023-10-01,Zentara,Aurelis Pharma (sponsor),8,1168,3328523.57,167
+2023-10-01,Zentara,Aurelis Pharma (sponsor),9,399,1167374.02,48
+2023-10-01,Zentara,Aurelis Pharma (sponsor),10,771,2191015.88,116
+2023-11-01,Zentara,Aurelis Pharma (sponsor),1,1299,3747170.62,186
+2023-11-01,Zentara,Aurelis Pharma (sponsor),2,815,2388209.35,116
+2023-11-01,Zentara,Aurelis Pharma (sponsor),3,1368,3936973.66,191
+2023-11-01,Zentara,Aurelis Pharma (sponsor),4,1086,3193767.83,128
+2023-11-01,Zentara,Aurelis Pharma (sponsor),5,364,1039961.1,37
+2023-11-01,Zentara,Aurelis Pharma (sponsor),6,1538,4438595.78,225
+2023-11-01,Zentara,Aurelis Pharma (sponsor),7,1223,3508553.11,125
+2023-11-01,Zentara,Aurelis Pharma (sponsor),8,1094,3180152.97,125
+2023-11-01,Zentara,Aurelis Pharma (sponsor),9,415,1205153.7,51
+2023-11-01,Zentara,Aurelis Pharma (sponsor),10,849,2464468.4,133
+2023-12-01,Zentara,Aurelis Pharma (sponsor),1,1328,3830379.91,197
+2023-12-01,Zentara,Aurelis Pharma (sponsor),2,874,2538905.83,99
+2023-12-01,Zentara,Aurelis Pharma (sponsor),3,1383,3959713.81,204
+2023-12-01,Zentara,Aurelis Pharma (sponsor),4,1246,3583180.57,178
+2023-12-01,Zentara,Aurelis Pharma (sponsor),5,383,1107643.43,57
+2023-12-01,Zentara,Aurelis Pharma (sponsor),6,1638,4785566.88,180
+2023-12-01,Zentara,Aurelis Pharma (sponsor),7,1344,3881601.71,179
+2023-12-01,Zentara,Aurelis Pharma (sponsor),8,1401,4088140.93,201
+2023-12-01,Zentara,Aurelis Pharma (sponsor),9,433,1237021.55,62
+2023-12-01,Zentara,Aurelis Pharma (sponsor),10,854,2446587.94,113
+2024-01-01,Zentara,Aurelis Pharma (sponsor),1,1401,4080773.61,154
+2024-01-01,Zentara,Aurelis Pharma (sponsor),2,860,2535255.41,99
+2024-01-01,Zentara,Aurelis Pharma (sponsor),3,1543,4428411.94,195
+2024-01-01,Zentara,Aurelis Pharma (sponsor),4,1262,3642847.06,171
+2024-01-01,Zentara,Aurelis Pharma (sponsor),5,371,1069525.29,51
+2024-01-01,Zentara,Aurelis Pharma (sponsor),6,1734,4973043.7,243
+2024-01-01,Zentara,Aurelis Pharma (sponsor),7,1281,3711450.05,165
+2024-01-01,Zentara,Aurelis Pharma (sponsor),8,1488,4309644.39,163
+2024-01-01,Zentara,Aurelis Pharma (sponsor),9,400,1146513.62,54
+2024-01-01,Zentara,Aurelis Pharma (sponsor),10,908,2558499.26,136
+2024-02-01,Zentara,Aurelis Pharma (sponsor),1,1369,3957312.03,206
+2024-02-01,Zentara,Aurelis Pharma (sponsor),2,934,2700920.44,116
+2024-02-01,Zentara,Aurelis Pharma (sponsor),3,1513,4435241.04,216
+2024-02-01,Zentara,Aurelis Pharma (sponsor),4,1239,3553479.65,173
+2024-02-01,Zentara,Aurelis Pharma (sponsor),5,419,1226105.77,47
+2024-02-01,Zentara,Aurelis Pharma (sponsor),6,1695,4976066.69,232
+2024-02-01,Zentara,Aurelis Pharma (sponsor),7,1394,4055519.88,212
+2024-02-01,Zentara,Aurelis Pharma (sponsor),8,1530,4404168.54,168
+2024-02-01,Zentara,Aurelis Pharma (sponsor),9,421,1223637.71,48
+2024-02-01,Zentara,Aurelis Pharma (sponsor),10,983,2880848.54,115
+2024-03-01,Zentara,Aurelis Pharma (sponsor),1,1361,3911030.77,204
+2024-03-01,Zentara,Aurelis Pharma (sponsor),2,977,2844478.61,123
+2024-03-01,Zentara,Aurelis Pharma (sponsor),3,1517,4458373.72,216
+2024-03-01,Zentara,Aurelis Pharma (sponsor),4,1260,3606908.64,158
+2024-03-01,Zentara,Aurelis Pharma (sponsor),5,413,1196289.29,45
+2024-03-01,Zentara,Aurelis Pharma (sponsor),6,1779,5102135.59,270
+2024-03-01,Zentara,Aurelis Pharma (sponsor),7,1465,4287512.18,182
+2024-03-01,Zentara,Aurelis Pharma (sponsor),8,1391,4013712.58,161
+2024-03-01,Zentara,Aurelis Pharma (sponsor),9,485,1408980.61,48
+2024-03-01,Zentara,Aurelis Pharma (sponsor),10,977,2825727.21,148
+2024-04-01,Zentara,Aurelis Pharma (sponsor),1,1493,4394342.23,155
+2024-04-01,Zentara,Aurelis Pharma (sponsor),2,948,2796928.07,109
+2024-04-01,Zentara,Aurelis Pharma (sponsor),3,1667,4763755.89,177
+2024-04-01,Zentara,Aurelis Pharma (sponsor),4,1368,3904946.66,166
+2024-04-01,Zentara,Aurelis Pharma (sponsor),5,403,1157217.87,42
+2024-04-01,Zentara,Aurelis Pharma (sponsor),6,1747,5095778.84,213
+2024-04-01,Zentara,Aurelis Pharma (sponsor),7,1462,4188813.1,221
+2024-04-01,Zentara,Aurelis Pharma (sponsor),8,1461,4251155.79,221
+2024-04-01,Zentara,Aurelis Pharma (sponsor),9,427,1223258.02,65
+2024-04-01,Zentara,Aurelis Pharma (sponsor),10,927,2697355.1,100
+2024-05-01,Zentara,Aurelis Pharma (sponsor),1,1553,4439269.11,171
+2024-05-01,Zentara,Aurelis Pharma (sponsor),2,924,2678527.1,146
+2024-05-01,Zentara,Aurelis Pharma (sponsor),3,1570,4555951.17,201
+2024-05-01,Zentara,Aurelis Pharma (sponsor),4,1300,3776891.17,195
+2024-05-01,Zentara,Aurelis Pharma (sponsor),5,412,1198847.9,54
+2024-05-01,Zentara,Aurelis Pharma (sponsor),6,1639,4751983.82,190
+2024-05-01,Zentara,Aurelis Pharma (sponsor),7,1381,4078574.17,200
+2024-05-01,Zentara,Aurelis Pharma (sponsor),8,1447,4127441.45,158
+2024-05-01,Zentara,Aurelis Pharma (sponsor),9,415,1209499.34,46
+2024-05-01,Zentara,Aurelis Pharma (sponsor),10,1002,2909760.22,127
+2024-06-01,Zentara,Aurelis Pharma (sponsor),1,1455,4227792.72,162
+2024-06-01,Zentara,Aurelis Pharma (sponsor),2,855,2442949.96,107
+2024-06-01,Zentara,Aurelis Pharma (sponsor),3,1667,4773979.77,237
+2024-06-01,Zentara,Aurelis Pharma (sponsor),4,1378,4018866.66,151
+2024-06-01,Zentara,Aurelis Pharma (sponsor),5,371,1084435.52,51
+2024-06-01,Zentara,Aurelis Pharma (sponsor),6,1786,5178456.5,221
+2024-06-01,Zentara,Aurelis Pharma (sponsor),7,1473,4229671.35,208
+2024-06-01,Zentara,Aurelis Pharma (sponsor),8,1496,4330494.71,213
+2024-06-01,Zentara,Aurelis Pharma (sponsor),9,455,1313624.48,47
+2024-06-01,Zentara,Aurelis Pharma (sponsor),10,895,2656705.76,110
+2024-07-01,Zentara,Aurelis Pharma (sponsor),1,1438,4135928.99,221
+2024-07-01,Zentara,Aurelis Pharma (sponsor),2,950,2731018.91,144
+2024-07-01,Zentara,Aurelis Pharma (sponsor),3,1574,4540199.52,230
+2024-07-01,Zentara,Aurelis Pharma (sponsor),4,1334,3847696.27,165
+2024-07-01,Zentara,Aurelis Pharma (sponsor),5,377,1112919.15,49
+2024-07-01,Zentara,Aurelis Pharma (sponsor),6,1759,5135836.3,211
+2024-07-01,Zentara,Aurelis Pharma (sponsor),7,1437,4136242.13,161
+2024-07-01,Zentara,Aurelis Pharma (sponsor),8,1571,4563302.61,171
+2024-07-01,Zentara,Aurelis Pharma (sponsor),9,453,1311466.56,49
+2024-07-01,Zentara,Aurelis Pharma (sponsor),10,918,2656984.65,127
+2024-08-01,Zentara,Aurelis Pharma (sponsor),1,1443,4216223.32,191
+2024-08-01,Zentara,Aurelis Pharma (sponsor),2,928,2685376.54,94
+2024-08-01,Zentara,Aurelis Pharma (sponsor),3,1503,4371841.78,175
+2024-08-01,Zentara,Aurelis Pharma (sponsor),4,1318,3814105.47,156
+2024-08-01,Zentara,Aurelis Pharma (sponsor),5,416,1216614.46,50
+2024-08-01,Zentara,Aurelis Pharma (sponsor),6,1824,5285069.88,214
+2024-08-01,Zentara,Aurelis Pharma (sponsor),7,1327,3812245.97,146
+2024-08-01,Zentara,Aurelis Pharma (sponsor),8,1479,4357467.25,224
+2024-08-01,Zentara,Aurelis Pharma (sponsor),9,460,1330923.96,72
+2024-08-01,Zentara,Aurelis Pharma (sponsor),10,909,2609685.67,136
+2024-09-01,Zentara,Aurelis Pharma (sponsor),1,1375,3976832.25,183
+2024-09-01,Zentara,Aurelis Pharma (sponsor),2,950,2708270.91,149
+2024-09-01,Zentara,Aurelis Pharma (sponsor),3,1643,4706139.98,248
+2024-09-01,Zentara,Aurelis Pharma (sponsor),4,1403,4088483.08,174
+2024-09-01,Zentara,Aurelis Pharma (sponsor),5,405,1171270.01,46
+2024-09-01,Zentara,Aurelis Pharma (sponsor),6,1782,5065613.81,242
+2024-09-01,Zentara,Aurelis Pharma (sponsor),7,1408,4064297.37,178
+2024-09-01,Zentara,Aurelis Pharma (sponsor),8,1481,4337696.65,195
+2024-09-01,Zentara,Aurelis Pharma (sponsor),9,443,1296092.36,46
+2024-09-01,Zentara,Aurelis Pharma (sponsor),10,947,2763119.26,97
+2024-10-01,Zentara,Aurelis Pharma (sponsor),1,1502,4288043.53,234
+2024-10-01,Zentara,Aurelis Pharma (sponsor),2,987,2871344.37,125
+2024-10-01,Zentara,Aurelis Pharma (sponsor),3,1539,4384711.77,209
+2024-10-01,Zentara,Aurelis Pharma (sponsor),4,1451,4213112.72,154
+2024-10-01,Zentara,Aurelis Pharma (sponsor),5,413,1219101.01,41
+2024-10-01,Zentara,Aurelis Pharma (sponsor),6,1817,5228709.45,273
+2024-10-01,Zentara,Aurelis Pharma (sponsor),7,1355,3882528.47,145
+2024-10-01,Zentara,Aurelis Pharma (sponsor),8,1518,4339295.3,216
+2024-10-01,Zentara,Aurelis Pharma (sponsor),9,466,1353107.68,47
+2024-10-01,Zentara,Aurelis Pharma (sponsor),10,1005,2889828.44,146
+2024-11-01,Zentara,Aurelis Pharma (sponsor),1,1514,4350033.6,206
+2024-11-01,Zentara,Aurelis Pharma (sponsor),2,1047,3036199.04,136
+2024-11-01,Zentara,Aurelis Pharma (sponsor),3,1626,4701619.46,255
+2024-11-01,Zentara,Aurelis Pharma (sponsor),4,1355,3899312.04,199
+2024-11-01,Zentara,Aurelis Pharma (sponsor),5,464,1351089.39,48
+2024-11-01,Zentara,Aurelis Pharma (sponsor),6,1750,5097686.0,211
+2024-11-01,Zentara,Aurelis Pharma (sponsor),7,1519,4387817.5,225
+2024-11-01,Zentara,Aurelis Pharma (sponsor),8,1580,4552499.01,169
+2024-11-01,Zentara,Aurelis Pharma (sponsor),9,491,1425797.45,69
+2024-11-01,Zentara,Aurelis Pharma (sponsor),10,1011,2934665.15,118
+2024-12-01,Zentara,Aurelis Pharma (sponsor),1,1562,4476478.67,212
+2024-12-01,Zentara,Aurelis Pharma (sponsor),2,1032,3020277.65,159
+2024-12-01,Zentara,Aurelis Pharma (sponsor),3,1711,4996631.22,273
+2024-12-01,Zentara,Aurelis Pharma (sponsor),4,1501,4376400.93,235
+2024-12-01,Zentara,Aurelis Pharma (sponsor),5,469,1351521.16,69
+2024-12-01,Zentara,Aurelis Pharma (sponsor),6,1897,5457229.24,213
+2024-12-01,Zentara,Aurelis Pharma (sponsor),7,1472,4282972.04,169
+2024-12-01,Zentara,Aurelis Pharma (sponsor),8,1514,4409849.57,187
+2024-12-01,Zentara,Aurelis Pharma (sponsor),9,537,1575894.22,66
+2024-12-01,Zentara,Aurelis Pharma (sponsor),10,1003,2835041.75,104
+2023-01-01,Corvexa,Novarex Labs,1,1255,3831534.46,186
+2023-01-01,Corvexa,Novarex Labs,2,793,2407590.0,80
+2023-01-01,Corvexa,Novarex Labs,3,1310,3981585.81,197
+2023-01-01,Corvexa,Novarex Labs,4,1109,3363609.19,132
+2023-01-01,Corvexa,Novarex Labs,5,367,1144098.64,43
+2023-01-01,Corvexa,Novarex Labs,6,1631,4992038.44,259
+2023-01-01,Corvexa,Novarex Labs,7,1185,3636626.07,150
+2023-01-01,Corvexa,Novarex Labs,8,1328,4043807.45,171
+2023-01-01,Corvexa,Novarex Labs,9,436,1341337.24,56
+2023-01-01,Corvexa,Novarex Labs,10,862,2688377.24,109
+2023-02-01,Corvexa,Novarex Labs,1,1320,3992980.13,169
+2023-02-01,Corvexa,Novarex Labs,2,768,2353933.97,102
+2023-02-01,Corvexa,Novarex Labs,3,1462,4465284.73,191
+2023-02-01,Corvexa,Novarex Labs,4,1156,3613863.51,128
+2023-02-01,Corvexa,Novarex Labs,5,351,1101219.49,37
+2023-02-01,Corvexa,Novarex Labs,6,1616,4940099.99,193
+2023-02-01,Corvexa,Novarex Labs,7,1255,3927972.78,200
+2023-02-01,Corvexa,Novarex Labs,8,1251,3819205.8,159
+2023-02-01,Corvexa,Novarex Labs,9,405,1252898.45,58
+2023-02-01,Corvexa,Novarex Labs,10,774,2361890.11,103
+2023-03-01,Corvexa,Novarex Labs,1,1306,3976566.34,195
+2023-03-01,Corvexa,Novarex Labs,2,798,2456782.76,98
+2023-03-01,Corvexa,Novarex Labs,3,1378,4244202.49,140
+2023-03-01,Corvexa,Novarex Labs,4,1185,3682529.06,123
+2023-03-01,Corvexa,Novarex Labs,5,360,1118314.49,42
+2023-03-01,Corvexa,Novarex Labs,6,1663,5138256.52,224
+2023-03-01,Corvexa,Novarex Labs,7,1254,3915984.18,133
+2023-03-01,Corvexa,Novarex Labs,8,1298,3938169.55,178
+2023-03-01,Corvexa,Novarex Labs,9,373,1154311.4,56
+2023-03-01,Corvexa,Novarex Labs,10,774,2381741.79,99
+2023-04-01,Corvexa,Novarex Labs,1,1301,3989160.57,207
+2023-04-01,Corvexa,Novarex Labs,2,805,2484385.97,93
+2023-04-01,Corvexa,Novarex Labs,3,1370,4267777.53,186
+2023-04-01,Corvexa,Novarex Labs,4,1170,3572018.68,123
+2023-04-01,Corvexa,Novarex Labs,5,347,1054395.12,43
+2023-04-01,Corvexa,Novarex Labs,6,1603,4944458.62,201
+2023-04-01,Corvexa,Novarex Labs,7,1198,3676599.15,177
+2023-04-01,Corvexa,Novarex Labs,8,1282,3893237.48,201
+2023-04-01,Corvexa,Novarex Labs,9,407,1249855.75,48
+2023-04-01,Corvexa,Novarex Labs,10,853,2594378.04,105
+2023-05-01,Corvexa,Novarex Labs,1,1379,4317741.38,156
+2023-05-01,Corvexa,Novarex Labs,2,784,2434206.89,103
+2023-05-01,Corvexa,Novarex Labs,3,1384,4277853.27,167
+2023-05-01,Corvexa,Novarex Labs,4,1182,3653584.31,168
+2023-05-01,Corvexa,Novarex Labs,5,361,1116405.43,51
+2023-05-01,Corvexa,Novarex Labs,6,1510,4652388.67,221
+2023-05-01,Corvexa,Novarex Labs,7,1270,3908153.87,132
+2023-05-01,Corvexa,Novarex Labs,8,1223,3677931.93,134
+2023-05-01,Corvexa,Novarex Labs,9,377,1169793.15,38
+2023-05-01,Corvexa,Novarex Labs,10,808,2477321.54,121
+2023-06-01,Corvexa,Novarex Labs,1,1239,3911118.84,143
+2023-06-01,Corvexa,Novarex Labs,2,796,2497944.67,112
+2023-06-01,Corvexa,Novarex Labs,3,1320,4110974.82,190
+2023-06-01,Corvexa,Novarex Labs,4,1151,3543465.05,180
+2023-06-01,Corvexa,Novarex Labs,5,323,1017979.07,38
+2023-06-01,Corvexa,Novarex Labs,6,1482,4468907.72,171
+2023-06-01,Corvexa,Novarex Labs,7,1102,3421459.82,148
+2023-06-01,Corvexa,Novarex Labs,8,1219,3695791.33,172
+2023-06-01,Corvexa,Novarex Labs,9,382,1180594.87,45
+2023-06-01,Corvexa,Novarex Labs,10,798,2492545.6,102
+2023-07-01,Corvexa,Novarex Labs,1,1192,3671675.25,168
+2023-07-01,Corvexa,Novarex Labs,2,770,2399415.36,93
+2023-07-01,Corvexa,Novarex Labs,3,1375,4225028.58,153
+2023-07-01,Corvexa,Novarex Labs,4,1107,3433618.27,133
+2023-07-01,Corvexa,Novarex Labs,5,379,1164395.99,44
+2023-07-01,Corvexa,Novarex Labs,6,1511,4705315.89,219
+2023-07-01,Corvexa,Novarex Labs,7,1215,3742589.04,157
+2023-07-01,Corvexa,Novarex Labs,8,1299,4030212.08,148
+2023-07-01,Corvexa,Novarex Labs,9,389,1193061.05,51
+2023-07-01,Corvexa,Novarex Labs,10,774,2367225.81,80
+2023-08-01,Corvexa,Novarex Labs,1,1305,3975098.14,150
+2023-08-01,Corvexa,Novarex Labs,2,819,2545487.66,126
+2023-08-01,Corvexa,Novarex Labs,3,1402,4335336.71,149
+2023-08-01,Corvexa,Novarex Labs,4,1090,3380637.19,140
+2023-08-01,Corvexa,Novarex Labs,5,336,1038068.51,40
+2023-08-01,Corvexa,Novarex Labs,6,1468,4485171.97,186
+2023-08-01,Corvexa,Novarex Labs,7,1268,3891330.02,201
+2023-08-01,Corvexa,Novarex Labs,8,1286,3987551.21,131
+2023-08-01,Corvexa,Novarex Labs,9,413,1277426.85,45
+2023-08-01,Corvexa,Novarex Labs,10,756,2357220.37,88
+2023-09-01,Corvexa,Novarex Labs,1,1265,3882444.22,171
+2023-09-01,Corvexa,Novarex Labs,2,831,2557395.75,91
+2023-09-01,Corvexa,Novarex Labs,3,1354,4080846.71,208
+2023-09-01,Corvexa,Novarex Labs,4,1259,3913363.36,169
+2023-09-01,Corvexa,Novarex Labs,5,347,1055959.32,44
+2023-09-01,Corvexa,Novarex Labs,6,1544,4751561.6,182
+2023-09-01,Corvexa,Novarex Labs,7,1268,3939550.18,142
+2023-09-01,Corvexa,Novarex Labs,8,1260,3875704.36,184
+2023-09-01,Corvexa,Novarex Labs,9,402,1212956.52,41
+2023-09-01,Corvexa,Novarex Labs,10,762,2345063.16,93
+2023-10-01,Corvexa,Novarex Labs,1,1223,3730024.2,145
+2023-10-01,Corvexa,Novarex Labs,2,915,2832972.2,145
+2023-10-01,Corvexa,Novarex Labs,3,1426,4350891.48,208
+2023-10-01,Corvexa,Novarex Labs,4,1181,3645391.06,133
+2023-10-01,Corvexa,Novarex Labs,5,351,1086656.62,54
+2023-10-01,Corvexa,Novarex Labs,6,1598,4915393.91,164
+2023-10-01,Corvexa,Novarex Labs,7,1337,4206930.04,137
+2023-10-01,Corvexa,Novarex Labs,8,1379,4186587.51,138
+2023-10-01,Corvexa,Novarex Labs,9,413,1289969.65,52
+2023-10-01,Corvexa,Novarex Labs,10,798,2443092.02,111
+2023-11-01,Corvexa,Novarex Labs,1,1384,4318765.56,142
+2023-11-01,Corvexa,Novarex Labs,2,855,2656115.44,92
+2023-11-01,Corvexa,Novarex Labs,3,1449,4478869.19,151
+2023-11-01,Corvexa,Novarex Labs,4,1225,3824853.07,159
+2023-11-01,Corvexa,Novarex Labs,5,380,1209217.26,50
+2023-11-01,Corvexa,Novarex Labs,6,1653,5047445.78,196
+2023-11-01,Corvexa,Novarex Labs,7,1340,4074870.96,201
+2023-11-01,Corvexa,Novarex Labs,8,1374,4259950.37,176
+2023-11-01,Corvexa,Novarex Labs,9,409,1263958.34,51
+2023-11-01,Corvexa,Novarex Labs,10,807,2529161.8,122
+2023-12-01,Corvexa,Novarex Labs,1,1504,4579383.63,183
+2023-12-01,Corvexa,Novarex Labs,2,898,2834653.97,113
+2023-12-01,Corvexa,Novarex Labs,3,1566,4839500.06,159
+2023-12-01,Corvexa,Novarex Labs,4,1265,3937772.59,169
+2023-12-01,Corvexa,Novarex Labs,5,362,1124078.95,52
+2023-12-01,Corvexa,Novarex Labs,6,1703,5282260.34,220
+2023-12-01,Corvexa,Novarex Labs,7,1264,3903032.29,179
+2023-12-01,Corvexa,Novarex Labs,8,1374,4203700.41,170
+2023-12-01,Corvexa,Novarex Labs,9,441,1378309.82,51
+2023-12-01,Corvexa,Novarex Labs,10,898,2727813.08,102
+2024-01-01,Corvexa,Novarex Labs,1,1328,4039208.14,161
+2024-01-01,Corvexa,Novarex Labs,2,905,2761054.98,115
+2024-01-01,Corvexa,Novarex Labs,3,1522,4689666.94,183
+2024-01-01,Corvexa,Novarex Labs,4,1302,4028265.82,160
+2024-01-01,Corvexa,Novarex Labs,5,374,1154801.95,58
+2024-01-01,Corvexa,Novarex Labs,6,1698,5244749.51,252
+2024-01-01,Corvexa,Novarex Labs,7,1342,4155455.21,193
+2024-01-01,Corvexa,Novarex Labs,8,1409,4363155.28,158
+2024-01-01,Corvexa,Novarex Labs,9,426,1333390.47,66
+2024-01-01,Corvexa,Novarex Labs,10,851,2626077.23,89
+2024-02-01,Corvexa,Novarex Labs,1,1326,4011211.81,196
+2024-02-01,Corvexa,Novarex Labs,2,809,2526911.11,84
+2024-02-01,Corvexa,Novarex Labs,3,1460,4435533.93,191
+2024-02-01,Corvexa,Novarex Labs,4,1315,4050819.36,140
+2024-02-01,Corvexa,Novarex Labs,5,418,1270451.48,45
+2024-02-01,Corvexa,Novarex Labs,6,1591,4903057.86,246
+2024-02-01,Corvexa,Novarex Labs,7,1323,4156014.17,158
+2024-02-01,Corvexa,Novarex Labs,8,1475,4621815.57,225
+2024-02-01,Corvexa,Novarex Labs,9,446,1356758.6,64
+2024-02-01,Corvexa,Novarex Labs,10,900,2786497.43,129
+2024-03-01,Corvexa,Novarex Labs,1,1351,4232839.71,155
+2024-03-01,Corvexa,Novarex Labs,2,815,2518353.69,98
+2024-03-01,Corvexa,Novarex Labs,3,1409,4329452.06,173
+2024-03-01,Corvexa,Novarex Labs,4,1227,3776423.57,190
+2024-03-01,Corvexa,Novarex Labs,5,379,1161123.87,51
+2024-03-01,Corvexa,Novarex Labs,6,1658,5095938.09,206
+2024-03-01,Corvexa,Novarex Labs,7,1391,4264626.2,188
+2024-03-01,Corvexa,Novarex Labs,8,1426,4332880.9,184
+2024-03-01,Corvexa,Novarex Labs,9,451,1379487.6,54
+2024-03-01,Corvexa,Novarex Labs,10,897,2727007.57,133
+2024-04-01,Corvexa,Novarex Labs,1,1395,4204330.4,184
+2024-04-01,Corvexa,Novarex Labs,2,842,2615457.25,120
+2024-04-01,Corvexa,Novarex Labs,3,1567,4883638.59,190
+2024-04-01,Corvexa,Novarex Labs,4,1242,3814700.59,195
+2024-04-01,Corvexa,Novarex Labs,5,396,1219372.31,47
+2024-04-01,Corvexa,Novarex Labs,6,1600,4898602.13,186
+2024-04-01,Corvexa,Novarex Labs,7,1330,4149493.22,184
+2024-04-01,Corvexa,Novarex Labs,8,1376,4284394.1,206
+2024-04-01,Corvexa,Novarex Labs,9,434,1357657.87,62
+2024-04-01,Corvexa,Novarex Labs,10,953,2898984.74,112
+2024-05-01,Corvexa,Novarex Labs,1,1391,4262780.52,142
+2024-05-01,Corvexa,Novarex Labs,2,881,2760894.05,140
+2024-05-01,Corvexa,Novarex Labs,3,1489,4525617.87,191
+2024-05-01,Corvexa,Novarex Labs,4,1272,3916241.06,144
+2024-05-01,Corvexa,Novarex Labs,5,359,1124693.58,37
+2024-05-01,Corvexa,Novarex Labs,6,1606,4924548.91,198
+2024-05-01,Corvexa,Novarex Labs,7,1236,3780337.42,164
+2024-05-01,Corvexa,Novarex Labs,8,1265,3876911.6,149
+2024-05-01,Corvexa,Novarex Labs,9,419,1299292.03,59
+2024-05-01,Corvexa,Novarex Labs,10,929,2869847.74,111
+2024-06-01,Corvexa,Novarex Labs,1,1391,4187354.06,212
+2024-06-01,Corvexa,Novarex Labs,2,859,2656253.55,135
+2024-06-01,Corvexa,Novarex Labs,3,1504,4630818.78,212
+2024-06-01,Corvexa,Novarex Labs,4,1181,3648510.53,177
+2024-06-01,Corvexa,Novarex Labs,5,386,1183625.08,47
+2024-06-01,Corvexa,Novarex Labs,6,1543,4788495.41,212
+2024-06-01,Corvexa,Novarex Labs,7,1324,4078052.46,197
+2024-06-01,Corvexa,Novarex Labs,8,1367,4266152.6,218
+2024-06-01,Corvexa,Novarex Labs,9,429,1328235.18,52
+2024-06-01,Corvexa,Novarex Labs,10,869,2690085.41,94
+2024-07-01,Corvexa,Novarex Labs,1,1292,3974221.48,144
+2024-07-01,Corvexa,Novarex Labs,2,816,2490956.59,86
+2024-07-01,Corvexa,Novarex Labs,3,1537,4786179.51,204
+2024-07-01,Corvexa,Novarex Labs,4,1107,3423522.63,152
+2024-07-01,Corvexa,Novarex Labs,5,375,1162563.74,38
+2024-07-01,Corvexa,Novarex Labs,6,1533,4765340.67,198
+2024-07-01,Corvexa,Novarex Labs,7,1309,3994634.4,196
+2024-07-01,Corvexa,Novarex Labs,8,1378,4232847.15,151
+2024-07-01,Corvexa,Novarex Labs,9,407,1237256.23,58
+2024-07-01,Corvexa,Novarex Labs,10,829,2568158.62,107
+2024-08-01,Corvexa,Novarex Labs,1,1308,4026262.11,207
+2024-08-01,Corvexa,Novarex Labs,2,915,2802996.99,142
+2024-08-01,Corvexa,Novarex Labs,3,1396,4301788.19,173
+2024-08-01,Corvexa,Novarex Labs,4,1190,3684747.01,160
+2024-08-01,Corvexa,Novarex Labs,5,373,1159730.54,51
+2024-08-01,Corvexa,Novarex Labs,6,1568,4908837.43,236
+2024-08-01,Corvexa,Novarex Labs,7,1225,3749675.85,143
+2024-08-01,Corvexa,Novarex Labs,8,1303,4036063.52,208
+2024-08-01,Corvexa,Novarex Labs,9,400,1222369.53,60
+2024-08-01,Corvexa,Novarex Labs,10,940,2936675.19,105
+2024-09-01,Corvexa,Novarex Labs,1,1433,4479896.24,213
+2024-09-01,Corvexa,Novarex Labs,2,860,2657927.58,131
+2024-09-01,Corvexa,Novarex Labs,3,1464,4472722.75,175
+2024-09-01,Corvexa,Novarex Labs,4,1362,4126396.8,155
+2024-09-01,Corvexa,Novarex Labs,5,382,1173982.13,47
+2024-09-01,Corvexa,Novarex Labs,6,1636,5007852.04,205
+2024-09-01,Corvexa,Novarex Labs,7,1369,4196703.53,188
+2024-09-01,Corvexa,Novarex Labs,8,1404,4368435.34,217
+2024-09-01,Corvexa,Novarex Labs,9,401,1222769.39,50
+2024-09-01,Corvexa,Novarex Labs,10,955,2967683.65,112
+2024-10-01,Corvexa,Novarex Labs,1,1430,4420223.08,143
+2024-10-01,Corvexa,Novarex Labs,2,928,2862222.51,132
+2024-10-01,Corvexa,Novarex Labs,3,1461,4481754.99,188
+2024-10-01,Corvexa,Novarex Labs,4,1316,4053710.53,161
+2024-10-01,Corvexa,Novarex Labs,5,391,1199347.54,54
+2024-10-01,Corvexa,Novarex Labs,6,1708,5242825.04,247
+2024-10-01,Corvexa,Novarex Labs,7,1344,4079040.58,180
+2024-10-01,Corvexa,Novarex Labs,8,1383,4281408.69,177
+2024-10-01,Corvexa,Novarex Labs,9,441,1371296.38,55
+2024-10-01,Corvexa,Novarex Labs,10,955,2916789.29,121
+2024-11-01,Corvexa,Novarex Labs,1,1416,4328162.88,188
+2024-11-01,Corvexa,Novarex Labs,2,917,2823740.75,123
+2024-11-01,Corvexa,Novarex Labs,3,1573,4893604.56,161
+2024-11-01,Corvexa,Novarex Labs,4,1388,4263940.22,212
+2024-11-01,Corvexa,Novarex Labs,5,413,1266470.06,52
+2024-11-01,Corvexa,Novarex Labs,6,1761,5485641.81,280
+2024-11-01,Corvexa,Novarex Labs,7,1411,4374160.26,218
+2024-11-01,Corvexa,Novarex Labs,8,1489,4525600.63,209
+2024-11-01,Corvexa,Novarex Labs,9,421,1314527.2,64
+2024-11-01,Corvexa,Novarex Labs,10,1014,3100800.24,117
+2024-12-01,Corvexa,Novarex Labs,1,1535,4642412.47,176
+2024-12-01,Corvexa,Novarex Labs,2,977,3015048.64,112
+2024-12-01,Corvexa,Novarex Labs,3,1684,5103558.52,220
+2024-12-01,Corvexa,Novarex Labs,4,1333,4049405.08,145
+2024-12-01,Corvexa,Novarex Labs,5,451,1425086.58,71
+2024-12-01,Corvexa,Novarex Labs,6,1747,5352800.33,224
+2024-12-01,Corvexa,Novarex Labs,7,1411,4361679.66,197
+2024-12-01,Corvexa,Novarex Labs,8,1456,4523351.72,160
+2024-12-01,Corvexa,Novarex Labs,9,472,1488529.53,49
+2024-12-01,Corvexa,Novarex Labs,10,1058,3303595.18,141
+2023-01-01,Lumiril,Helvia Therapeutics,1,903,2030022.87,116
+2023-01-01,Lumiril,Helvia Therapeutics,2,539,1202656.72,79
+2023-01-01,Lumiril,Helvia Therapeutics,3,959,2155224.65,130
+2023-01-01,Lumiril,Helvia Therapeutics,4,806,1828818.29,95
+2023-01-01,Lumiril,Helvia Therapeutics,5,238,528642.6,29
+2023-01-01,Lumiril,Helvia Therapeutics,6,1097,2413920.05,175
+2023-01-01,Lumiril,Helvia Therapeutics,7,847,1912726.67,87
+2023-01-01,Lumiril,Helvia Therapeutics,8,929,2083289.98,142
+2023-01-01,Lumiril,Helvia Therapeutics,9,255,571791.84,36
+2023-01-01,Lumiril,Helvia Therapeutics,10,575,1283222.18,75
+2023-02-01,Lumiril,Helvia Therapeutics,1,921,1999125.91,126
+2023-02-01,Lumiril,Helvia Therapeutics,2,557,1268128.57,85
+2023-02-01,Lumiril,Helvia Therapeutics,3,931,2089992.39,135
+2023-02-01,Lumiril,Helvia Therapeutics,4,785,1766252.86,93
+2023-02-01,Lumiril,Helvia Therapeutics,5,233,526946.03,31
+2023-02-01,Lumiril,Helvia Therapeutics,6,1085,2456244.39,129
+2023-02-01,Lumiril,Helvia Therapeutics,7,839,1867932.66,90
+2023-02-01,Lumiril,Helvia Therapeutics,8,889,2006083.6,101
+2023-02-01,Lumiril,Helvia Therapeutics,9,269,613058.0,32
+2023-02-01,Lumiril,Helvia Therapeutics,10,558,1236048.82,56
+2023-03-01,Lumiril,Helvia Therapeutics,1,873,1969492.23,132
+2023-03-01,Lumiril,Helvia Therapeutics,2,552,1236147.95,62
+2023-03-01,Lumiril,Helvia Therapeutics,3,941,2157382.51,116
+2023-03-01,Lumiril,Helvia Therapeutics,4,755,1703419.38,106
+2023-03-01,Lumiril,Helvia Therapeutics,5,249,565072.0,32
+2023-03-01,Lumiril,Helvia Therapeutics,6,1099,2449914.1,113
+2023-03-01,Lumiril,Helvia Therapeutics,7,864,1930888.29,91
+2023-03-01,Lumiril,Helvia Therapeutics,8,894,1999146.6,132
+2023-03-01,Lumiril,Helvia Therapeutics,9,276,619838.78,36
+2023-03-01,Lumiril,Helvia Therapeutics,10,542,1215015.49,81
+2023-04-01,Lumiril,Helvia Therapeutics,1,866,1945092.24,103
+2023-04-01,Lumiril,Helvia Therapeutics,2,584,1305852.8,65
+2023-04-01,Lumiril,Helvia Therapeutics,3,958,2161094.54,130
+2023-04-01,Lumiril,Helvia Therapeutics,4,770,1743898.27,118
+2023-04-01,Lumiril,Helvia Therapeutics,5,239,531556.53,27
+2023-04-01,Lumiril,Helvia Therapeutics,6,1046,2357622.5,150
+2023-04-01,Lumiril,Helvia Therapeutics,7,821,1855482.6,97
+2023-04-01,Lumiril,Helvia Therapeutics,8,890,2029454.46,101
+2023-04-01,Lumiril,Helvia Therapeutics,9,274,612437.98,43
+2023-04-01,Lumiril,Helvia Therapeutics,10,594,1325936.12,74
+2023-05-01,Lumiril,Helvia Therapeutics,1,855,1938814.07,86
+2023-05-01,Lumiril,Helvia Therapeutics,2,571,1271116.23,71
+2023-05-01,Lumiril,Helvia Therapeutics,3,994,2246162.66,103
+2023-05-01,Lumiril,Helvia Therapeutics,4,824,1882749.31,130
+2023-05-01,Lumiril,Helvia Therapeutics,5,245,560028.18,26
+2023-05-01,Lumiril,Helvia Therapeutics,6,1089,2501814.66,141
+2023-05-01,Lumiril,Helvia Therapeutics,7,767,1740881.96,115
+2023-05-01,Lumiril,Helvia Therapeutics,8,877,1945356.02,115
+2023-05-01,Lumiril,Helvia Therapeutics,9,256,570884.09,35
+2023-05-01,Lumiril,Helvia Therapeutics,10,532,1204756.72,67
+2023-06-01,Lumiril,Helvia Therapeutics,1,934,2089743.88,137
+2023-06-01,Lumiril,Helvia Therapeutics,2,557,1240400.63,74
+2023-06-01,Lumiril,Helvia Therapeutics,3,958,2120216.6,126
+2023-06-01,Lumiril,Helvia Therapeutics,4,756,1702394.71,80
+2023-06-01,Lumiril,Helvia Therapeutics,5,241,552086.45,35
+2023-06-01,Lumiril,Helvia Therapeutics,6,1001,2243755.16,128
+2023-06-01,Lumiril,Helvia Therapeutics,7,907,2035857.88,95
+2023-06-01,Lumiril,Helvia Therapeutics,8,967,2144487.2,113
+2023-06-01,Lumiril,Helvia Therapeutics,9,281,641062.47,29
+2023-06-01,Lumiril,Helvia Therapeutics,10,594,1324749.54,86
+2023-07-01,Lumiril,Helvia Therapeutics,1,858,1902747.54,89
+2023-07-01,Lumiril,Helvia Therapeutics,2,568,1268270.48,59
+2023-07-01,Lumiril,Helvia Therapeutics,3,982,2239493.4,108
+2023-07-01,Lumiril,Helvia Therapeutics,4,759,1704869.23,120
+2023-07-01,Lumiril,Helvia Therapeutics,5,262,578802.41,40
+2023-07-01,Lumiril,Helvia Therapeutics,6,1107,2483303.35,145
+2023-07-01,Lumiril,Helvia Therapeutics,7,898,1986281.57,108
+2023-07-01,Lumiril,Helvia Therapeutics,8,846,1918369.96,119
+2023-07-01,Lumiril,Helvia Therapeutics,9,306,686820.56,40
+2023-07-01,Lumiril,Helvia Therapeutics,10,626,1412187.77,98
+2023-08-01,Lumiril,Helvia Therapeutics,1,946,2104053.89,135
+2023-08-01,Lumiril,Helvia Therapeutics,2,637,1405798.81,78
+2023-08-01,Lumiril,Helvia Therapeutics,3,1030,2312482.88,149
+2023-08-01,Lumiril,Helvia Therapeutics,4,823,1833295.81,103
+2023-08-01,Lumiril,Helvia Therapeutics,5,258,578877.02,29
+2023-08-01,Lumiril,Helvia Therapeutics,6,1178,2599141.65,156
+2023-08-01,Lumiril,Helvia Therapeutics,7,877,1981111.05,110
+2023-08-01,Lumiril,Helvia Therapeutics,8,991,2256207.77,139
+2023-08-01,Lumiril,Helvia Therapeutics,9,278,613734.19,36
+2023-08-01,Lumiril,Helvia Therapeutics,10,598,1335937.41,90
+2023-09-01,Lumiril,Helvia Therapeutics,1,929,2078709.62,108
+2023-09-01,Lumiril,Helvia Therapeutics,2,589,1309488.59,69
+2023-09-01,Lumiril,Helvia Therapeutics,3,1026,2310639.49,120
+2023-09-01,Lumiril,Helvia Therapeutics,4,939,2087128.18,113
+2023-09-01,Lumiril,Helvia Therapeutics,5,260,580765.31,31
+2023-09-01,Lumiril,Helvia Therapeutics,6,1269,2850429.26,161
+2023-09-01,Lumiril,Helvia Therapeutics,7,895,1989797.84,102
+2023-09-01,Lumiril,Helvia Therapeutics,8,1005,2243729.01,108
+2023-09-01,Lumiril,Helvia Therapeutics,9,320,716669.68,51
+2023-09-01,Lumiril,Helvia Therapeutics,10,602,1367498.93,73
+2023-10-01,Lumiril,Helvia Therapeutics,1,1011,2254768.66,137
+2023-10-01,Lumiril,Helvia Therapeutics,2,619,1389925.43,75
+2023-10-01,Lumiril,Helvia Therapeutics,3,1152,2599285.97,175
+2023-10-01,Lumiril,Helvia Therapeutics,4,860,1946031.63,93
+2023-10-01,Lumiril,Helvia Therapeutics,5,273,613974.28,27
+2023-10-01,Lumiril,Helvia Therapeutics,6,1132,2530139.01,164
+2023-10-01,Lumiril,Helvia Therapeutics,7,912,2039886.61,118
+2023-10-01,Lumiril,Helvia Therapeutics,8,949,2126674.07,138
+2023-10-01,Lumiril,Helvia Therapeutics,9,315,709825.58,45
+2023-10-01,Lumiril,Helvia Therapeutics,10,649,1472339.13,90
+2023-11-01,Lumiril,Helvia Therapeutics,1,1038,2327933.63,115
+2023-11-01,Lumiril,Helvia Therapeutics,2,633,1412425.33,79
+2023-11-01,Lumiril,Helvia Therapeutics,3,1175,2679445.97,187
+2023-11-01,Lumiril,Helvia Therapeutics,4,913,1969506.09,139
+2023-11-01,Lumiril,Helvia Therapeutics,5,266,596050.48,37
+2023-11-01,Lumiril,Helvia Therapeutics,6,1217,2704500.45,124
+2023-11-01,Lumiril,Helvia Therapeutics,7,947,2154735.92,144
+2023-11-01,Lumiril,Helvia Therapeutics,8,991,2222473.24,124
+2023-11-01,Lumiril,Helvia Therapeutics,9,311,691213.12,43
+2023-11-01,Lumiril,Helvia Therapeutics,10,648,1443374.02,86
+2023-12-01,Lumiril,Helvia Therapeutics,1,1021,2267054.93,106
+2023-12-01,Lumiril,Helvia Therapeutics,2,617,1379878.8,79
+2023-12-01,Lumiril,Helvia Therapeutics,3,1143,2553004.67,165
+2023-12-01,Lumiril,Helvia Therapeutics,4,920,2025295.2,122
+2023-12-01,Lumiril,Helvia Therapeutics,5,289,655029.9,28
+2023-12-01,Lumiril,Helvia Therapeutics,6,1271,2872193.82,168
+2023-12-01,Lumiril,Helvia Therapeutics,7,1010,2280152.42,113
+2023-12-01,Lumiril,Helvia Therapeutics,8,1039,2317061.52,129
+2023-12-01,Lumiril,Helvia Therapeutics,9,312,702070.98,42
+2023-12-01,Lumiril,Helvia Therapeutics,10,685,1559128.7,73
+2024-01-01,Lumiril,Helvia Therapeutics,1,1002,2234574.38,148
+2024-01-01,Lumiril,Helvia Therapeutics,2,659,1472281.61,79
+2024-01-01,Lumiril,Helvia Therapeutics,3,1057,2378477.71,164
+2024-01-01,Lumiril,Helvia Therapeutics,4,983,2227070.26,118
+2024-01-01,Lumiril,Helvia Therapeutics,5,306,678940.66,46
+2024-01-01,Lumiril,Helvia Therapeutics,6,1243,2770526.48,172
+2024-01-01,Lumiril,Helvia Therapeutics,7,959,2113592.7,126
+2024-01-01,Lumiril,Helvia Therapeutics,8,1033,2332782.57,124
+2024-01-01,Lumiril,Helvia Therapeutics,9,315,695164.19,36
+2024-01-01,Lumiril,Helvia Therapeutics,10,638,1439994.04,65
+2024-02-01,Lumiril,Helvia Therapeutics,1,1020,2302898.14,102
+2024-02-01,Lumiril,Helvia Therapeutics,2,675,1518248.53,70
+2024-02-01,Lumiril,Helvia Therapeutics,3,1090,2429604.25,166
+2024-02-01,Lumiril,Helvia Therapeutics,4,900,2019457.41,125
+2024-02-01,Lumiril,Helvia Therapeutics,5,296,668211.61,41
+2024-02-01,Lumiril,Helvia Therapeutics,6,1303,2881076.09,156
+2024-02-01,Lumiril,Helvia Therapeutics,7,1022,2305395.41,137
+2024-02-01,Lumiril,Helvia Therapeutics,8,1040,2361410.31,162
+2024-02-01,Lumiril,Helvia Therapeutics,9,331,736850.5,50
+2024-02-01,Lumiril,Helvia Therapeutics,10,642,1422852.07,94
+2024-03-01,Lumiril,Helvia Therapeutics,1,964,2145499.49,122
+2024-03-01,Lumiril,Helvia Therapeutics,2,592,1333376.91,92
+2024-03-01,Lumiril,Helvia Therapeutics,3,1065,2382235.61,154
+2024-03-01,Lumiril,Helvia Therapeutics,4,942,2091103.08,124
+2024-03-01,Lumiril,Helvia Therapeutics,5,265,585000.95,27
+2024-03-01,Lumiril,Helvia Therapeutics,6,1254,2841971.0,179
+2024-03-01,Lumiril,Helvia Therapeutics,7,1059,2383067.11,141
+2024-03-01,Lumiril,Helvia Therapeutics,8,1088,2447579.86,118
+2024-03-01,Lumiril,Helvia Therapeutics,9,307,684538.01,40
+2024-03-01,Lumiril,Helvia Therapeutics,10,672,1502595.7,90
+2024-04-01,Lumiril,Helvia Therapeutics,1,1073,2463859.55,126
+2024-04-01,Lumiril,Helvia Therapeutics,2,641,1432724.58,95
+2024-04-01,Lumiril,Helvia Therapeutics,3,1134,2543415.31,123
+2024-04-01,Lumiril,Helvia Therapeutics,4,903,2027218.53,95
+2024-04-01,Lumiril,Helvia Therapeutics,5,267,590612.19,37
+2024-04-01,Lumiril,Helvia Therapeutics,6,1189,2699257.89,156
+2024-04-01,Lumiril,Helvia Therapeutics,7,1020,2311955.6,157
+2024-04-01,Lumiril,Helvia Therapeutics,8,1008,2263714.61,132
+2024-04-01,Lumiril,Helvia Therapeutics,9,321,715645.29,33
+2024-04-01,Lumiril,Helvia Therapeutics,10,635,1433431.19,91
+2024-05-01,Lumiril,Helvia Therapeutics,1,936,2056052.42,147
+2024-05-01,Lumiril,Helvia Therapeutics,2,630,1402884.74,88
+2024-05-01,Lumiril,Helvia Therapeutics,3,1051,2332027.25,137
+2024-05-01,Lumiril,Helvia Therapeutics,4,932,2126216.15,130
+2024-05-01,Lumiril,Helvia Therapeutics,5,284,638642.82,45
+2024-05-01,Lumiril,Helvia Therapeutics,6,1200,2680908.99,165
+2024-05-01,Lumiril,Helvia Therapeutics,7,917,2061577.9,125
+2024-05-01,Lumiril,Helvia Therapeutics,8,1015,2283379.89,119
+2024-05-01,Lumiril,Helvia Therapeutics,9,315,704876.06,33
+2024-05-01,Lumiril,Helvia Therapeutics,10,683,1545988.41,92
+2024-06-01,Lumiril,Helvia Therapeutics,1,959,2146584.88,124
+2024-06-01,Lumiril,Helvia Therapeutics,2,663,1498172.46,66
+2024-06-01,Lumiril,Helvia Therapeutics,3,1236,2810741.05,165
+2024-06-01,Lumiril,Helvia Therapeutics,4,965,2158203.48,118
+2024-06-01,Lumiril,Helvia Therapeutics,5,298,661834.33,31
+2024-06-01,Lumiril,Helvia Therapeutics,6,1251,2799264.04,190
+2024-06-01,Lumiril,Helvia Therapeutics,7,983,2175356.32,140
+2024-06-01,Lumiril,Helvia Therapeutics,8,1035,2332163.71,135
+2024-06-01,Lumiril,Helvia Therapeutics,9,309,692799.72,37
+2024-06-01,Lumiril,Helvia Therapeutics,10,657,1477949.61,81
+2024-07-01,Lumiril,Helvia Therapeutics,1,1051,2305170.85,121
+2024-07-01,Lumiril,Helvia Therapeutics,2,698,1540882.08,83
+2024-07-01,Lumiril,Helvia Therapeutics,3,1082,2446125.66,157
+2024-07-01,Lumiril,Helvia Therapeutics,4,935,2100998.24,96
+2024-07-01,Lumiril,Helvia Therapeutics,5,269,600960.72,28
+2024-07-01,Lumiril,Helvia Therapeutics,6,1239,2820734.09,155
+2024-07-01,Lumiril,Helvia Therapeutics,7,1061,2381045.27,137
+2024-07-01,Lumiril,Helvia Therapeutics,8,1076,2451794.96,150
+2024-07-01,Lumiril,Helvia Therapeutics,9,331,743350.08,39
+2024-07-01,Lumiril,Helvia Therapeutics,10,692,1535835.81,71
+2024-08-01,Lumiril,Helvia Therapeutics,1,1047,2346414.85,135
+2024-08-01,Lumiril,Helvia Therapeutics,2,706,1596498.18,90
+2024-08-01,Lumiril,Helvia Therapeutics,3,1161,2602087.86,167
+2024-08-01,Lumiril,Helvia Therapeutics,4,1030,2359162.92,116
+2024-08-01,Lumiril,Helvia Therapeutics,5,302,682079.11,35
+2024-08-01,Lumiril,Helvia Therapeutics,6,1449,3247371.18,162
+2024-08-01,Lumiril,Helvia Therapeutics,7,1120,2504011.14,125
+2024-08-01,Lumiril,Helvia Therapeutics,8,1132,2497758.02,113
+2024-08-01,Lumiril,Helvia Therapeutics,9,348,774035.06,49
+2024-08-01,Lumiril,Helvia Therapeutics,10,718,1618649.47,72
+2024-09-01,Lumiril,Helvia Therapeutics,1,1118,2536273.74,167
+2024-09-01,Lumiril,Helvia Therapeutics,2,721,1602262.19,103
+2024-09-01,Lumiril,Helvia Therapeutics,3,1282,2850791.68,178
+2024-09-01,Lumiril,Helvia Therapeutics,4,1058,2367193.6,151
+2024-09-01,Lumiril,Helvia Therapeutics,5,298,667676.26,30
+2024-09-01,Lumiril,Helvia Therapeutics,6,1387,3066506.17,177
+2024-09-01,Lumiril,Helvia Therapeutics,7,1179,2602221.28,153
+2024-09-01,Lumiril,Helvia Therapeutics,8,1037,2328090.3,149
+2024-09-01,Lumiril,Helvia Therapeutics,9,366,825287.68,55
+2024-09-01,Lumiril,Helvia Therapeutics,10,758,1709652.35,90
+2024-10-01,Lumiril,Helvia Therapeutics,1,1183,2710069.44,119
+2024-10-01,Lumiril,Helvia Therapeutics,2,727,1646693.35,75
+2024-10-01,Lumiril,Helvia Therapeutics,3,1340,2990932.49,207
+2024-10-01,Lumiril,Helvia Therapeutics,4,1051,2348265.98,163
+2024-10-01,Lumiril,Helvia Therapeutics,5,335,751167.92,45
+2024-10-01,Lumiril,Helvia Therapeutics,6,1508,3419531.88,177
+2024-10-01,Lumiril,Helvia Therapeutics,7,1125,2549942.24,166
+2024-10-01,Lumiril,Helvia Therapeutics,8,1174,2628564.44,166
+2024-10-01,Lumiril,Helvia Therapeutics,9,348,774024.73,48
+2024-10-01,Lumiril,Helvia Therapeutics,10,774,1735328.3,112
+2024-11-01,Lumiril,Helvia Therapeutics,1,1217,2792399.09,189
+2024-11-01,Lumiril,Helvia Therapeutics,2,715,1591893.16,94
+2024-11-01,Lumiril,Helvia Therapeutics,3,1223,2779750.16,123
+2024-11-01,Lumiril,Helvia Therapeutics,4,983,2197496.14,120
+2024-11-01,Lumiril,Helvia Therapeutics,5,335,764862.82,41
+2024-11-01,Lumiril,Helvia Therapeutics,6,1408,3095414.01,202
+2024-11-01,Lumiril,Helvia Therapeutics,7,1052,2368685.89,129
+2024-11-01,Lumiril,Helvia Therapeutics,8,1226,2762718.44,133
+2024-11-01,Lumiril,Helvia Therapeutics,9,383,841703.25,44
+2024-11-01,Lumiril,Helvia Therapeutics,10,758,1679635.02,119
+2024-12-01,Lumiril,Helvia Therapeutics,1,1170,2616046.73,130
+2024-12-01,Lumiril,Helvia Therapeutics,2,770,1736014.96,111
+2024-12-01,Lumiril,Helvia Therapeutics,3,1295,2918255.78,149
+2024-12-01,Lumiril,Helvia Therapeutics,4,1115,2432990.55,142
+2024-12-01,Lumiril,Helvia Therapeutics,5,347,779227.05,43
+2024-12-01,Lumiril,Helvia Therapeutics,6,1313,2922128.22,163
+2024-12-01,Lumiril,Helvia Therapeutics,7,1093,2457902.89,122
+2024-12-01,Lumiril,Helvia Therapeutics,8,1189,2679260.9,177
+2024-12-01,Lumiril,Helvia Therapeutics,9,361,805344.14,46
+2024-12-01,Lumiril,Helvia Therapeutics,10,749,1676263.77,83
+2023-01-01,Aveltra,Medora Biosciences,1,802,2108250.97,107
+2023-01-01,Aveltra,Medora Biosciences,2,509,1327693.77,63
+2023-01-01,Aveltra,Medora Biosciences,3,807,2087261.38,100
+2023-01-01,Aveltra,Medora Biosciences,4,743,1959980.5,109
+2023-01-01,Aveltra,Medora Biosciences,5,218,569538.83,33
+2023-01-01,Aveltra,Medora Biosciences,6,987,2561098.83,103
+2023-01-01,Aveltra,Medora Biosciences,7,802,2074140.68,122
+2023-01-01,Aveltra,Medora Biosciences,8,781,2043736.37,106
+2023-01-01,Aveltra,Medora Biosciences,9,236,623926.43,28
+2023-01-01,Aveltra,Medora Biosciences,10,513,1355470.49,55
+2023-02-01,Aveltra,Medora Biosciences,1,772,2023423.27,100
+2023-02-01,Aveltra,Medora Biosciences,2,524,1379830.38,57
+2023-02-01,Aveltra,Medora Biosciences,3,914,2412390.87,138
+2023-02-01,Aveltra,Medora Biosciences,4,710,1882700.51,93
+2023-02-01,Aveltra,Medora Biosciences,5,225,584263.02,28
+2023-02-01,Aveltra,Medora Biosciences,6,950,2443647.82,127
+2023-02-01,Aveltra,Medora Biosciences,7,725,1873728.74,90
+2023-02-01,Aveltra,Medora Biosciences,8,698,1846020.22,102
+2023-02-01,Aveltra,Medora Biosciences,9,232,615761.78,24
+2023-02-01,Aveltra,Medora Biosciences,10,502,1302853.23,76
+2023-03-01,Aveltra,Medora Biosciences,1,803,2082511.27,123
+2023-03-01,Aveltra,Medora Biosciences,2,480,1263841.78,74
+2023-03-01,Aveltra,Medora Biosciences,3,847,2222396.99,128
+2023-03-01,Aveltra,Medora Biosciences,4,681,1766708.99,79
+2023-03-01,Aveltra,Medora Biosciences,5,221,581994.53,32
+2023-03-01,Aveltra,Medora Biosciences,6,954,2486733.32,115
+2023-03-01,Aveltra,Medora Biosciences,7,779,2039487.15,118
+2023-03-01,Aveltra,Medora Biosciences,8,767,2018526.95,112
+2023-03-01,Aveltra,Medora Biosciences,9,247,643493.76,37
+2023-03-01,Aveltra,Medora Biosciences,10,481,1253626.02,67
+2023-04-01,Aveltra,Medora Biosciences,1,780,2019444.47,101
+2023-04-01,Aveltra,Medora Biosciences,2,494,1277661.22,66
+2023-04-01,Aveltra,Medora Biosciences,3,872,2279019.43,92
+2023-04-01,Aveltra,Medora Biosciences,4,621,1631929.78,93
+2023-04-01,Aveltra,Medora Biosciences,5,206,544160.46,29
+2023-04-01,Aveltra,Medora Biosciences,6,950,2483667.53,141
+2023-04-01,Aveltra,Medora Biosciences,7,788,2108251.79,104
+2023-04-01,Aveltra,Medora Biosciences,8,757,1966162.99,109
+2023-04-01,Aveltra,Medora Biosciences,9,252,664731.94,38
+2023-04-01,Aveltra,Medora Biosciences,10,485,1281984.14,55
+2023-05-01,Aveltra,Medora Biosciences,1,762,2004180.43,113
+2023-05-01,Aveltra,Medora Biosciences,2,513,1328066.51,66
+2023-05-01,Aveltra,Medora Biosciences,3,807,2113899.16,91
+2023-05-01,Aveltra,Medora Biosciences,4,715,1876364.78,106
+2023-05-01,Aveltra,Medora Biosciences,5,216,569412.17,23
+2023-05-01,Aveltra,Medora Biosciences,6,939,2463416.91,122
+2023-05-01,Aveltra,Medora Biosciences,7,782,2008536.98,120
+2023-05-01,Aveltra,Medora Biosciences,8,786,2037393.54,88
+2023-05-01,Aveltra,Medora Biosciences,9,244,650764.77,26
+2023-05-01,Aveltra,Medora Biosciences,10,527,1393940.23,65
+2023-06-01,Aveltra,Medora Biosciences,1,801,2068786.14,123
+2023-06-01,Aveltra,Medora Biosciences,2,532,1381448.85,69
+2023-06-01,Aveltra,Medora Biosciences,3,886,2307243.25,129
+2023-06-01,Aveltra,Medora Biosciences,4,654,1719936.73,93
+2023-06-01,Aveltra,Medora Biosciences,5,232,600683.27,31
+2023-06-01,Aveltra,Medora Biosciences,6,922,2380147.94,93
+2023-06-01,Aveltra,Medora Biosciences,7,763,1996032.46,109
+2023-06-01,Aveltra,Medora Biosciences,8,817,2156983.43,112
+2023-06-01,Aveltra,Medora Biosciences,9,254,667704.36,25
+2023-06-01,Aveltra,Medora Biosciences,10,508,1302867.58,56
+2023-07-01,Aveltra,Medora Biosciences,1,761,1996900.45,76
+2023-07-01,Aveltra,Medora Biosciences,2,488,1258283.13,51
+2023-07-01,Aveltra,Medora Biosciences,3,919,2392898.9,121
+2023-07-01,Aveltra,Medora Biosciences,4,695,1799962.07,72
+2023-07-01,Aveltra,Medora Biosciences,5,226,592374.77,30
+2023-07-01,Aveltra,Medora Biosciences,6,950,2454562.19,129
+2023-07-01,Aveltra,Medora Biosciences,7,758,1998089.78,114
+2023-07-01,Aveltra,Medora Biosciences,8,839,2188071.72,122
+2023-07-01,Aveltra,Medora Biosciences,9,266,691224.91,37
+2023-07-01,Aveltra,Medora Biosciences,10,564,1482435.68,84
+2023-08-01,Aveltra,Medora Biosciences,1,857,2232963.96,104
+2023-08-01,Aveltra,Medora Biosciences,2,484,1283256.42,68
+2023-08-01,Aveltra,Medora Biosciences,3,900,2350312.57,119
+2023-08-01,Aveltra,Medora Biosciences,4,743,1936743.29,95
+2023-08-01,Aveltra,Medora Biosciences,5,232,601691.4,35
+2023-08-01,Aveltra,Medora Biosciences,6,1058,2743792.61,122
+2023-08-01,Aveltra,Medora Biosciences,7,829,2195044.93,129
+2023-08-01,Aveltra,Medora Biosciences,8,836,2196609.8,103
+2023-08-01,Aveltra,Medora Biosciences,9,261,685132.59,40
+2023-08-01,Aveltra,Medora Biosciences,10,511,1342108.11,77
+2023-09-01,Aveltra,Medora Biosciences,1,878,2282206.66,89
+2023-09-01,Aveltra,Medora Biosciences,2,526,1390149.98,55
+2023-09-01,Aveltra,Medora Biosciences,3,941,2452498.31,145
+2023-09-01,Aveltra,Medora Biosciences,4,766,1966692.5,110
+2023-09-01,Aveltra,Medora Biosciences,5,244,639966.16,30
+2023-09-01,Aveltra,Medora Biosciences,6,936,2455972.02,118
+2023-09-01,Aveltra,Medora Biosciences,7,759,1981911.43,84
+2023-09-01,Aveltra,Medora Biosciences,8,824,2174078.12,128
+2023-09-01,Aveltra,Medora Biosciences,9,261,688070.98,34
+2023-09-01,Aveltra,Medora Biosciences,10,541,1410974.18,84
+2023-10-01,Aveltra,Medora Biosciences,1,866,2245799.61,109
+2023-10-01,Aveltra,Medora Biosciences,2,498,1302011.72,61
+2023-10-01,Aveltra,Medora Biosciences,3,830,2172694.15,132
+2023-10-01,Aveltra,Medora Biosciences,4,668,1761443.82,79
+2023-10-01,Aveltra,Medora Biosciences,5,214,570572.8,23
+2023-10-01,Aveltra,Medora Biosciences,6,1010,2617454.77,101
+2023-10-01,Aveltra,Medora Biosciences,7,837,2187190.73,104
+2023-10-01,Aveltra,Medora Biosciences,8,836,2193699.03,87
+2023-10-01,Aveltra,Medora Biosciences,9,245,648119.66,30
+2023-10-01,Aveltra,Medora Biosciences,10,571,1482711.15,89
+2023-11-01,Aveltra,Medora Biosciences,1,802,2132919.25,127
+2023-11-01,Aveltra,Medora Biosciences,2,486,1271737.53,53
+2023-11-01,Aveltra,Medora Biosciences,3,876,2260544.64,107
+2023-11-01,Aveltra,Medora Biosciences,4,733,1918574.41,94
+2023-11-01,Aveltra,Medora Biosciences,5,224,578712.54,31
+2023-11-01,Aveltra,Medora Biosciences,6,945,2478063.28,132
+2023-11-01,Aveltra,Medora Biosciences,7,816,2132394.97,112
+2023-11-01,Aveltra,Medora Biosciences,8,823,2187343.78,84
+2023-11-01,Aveltra,Medora Biosciences,9,248,657592.6,36
+2023-11-01,Aveltra,Medora Biosciences,10,537,1403343.04,78
+2023-12-01,Aveltra,Medora Biosciences,1,768,1990691.95,108
+2023-12-01,Aveltra,Medora Biosciences,2,513,1342557.2,78
+2023-12-01,Aveltra,Medora Biosciences,3,886,2305914.43,110
+2023-12-01,Aveltra,Medora Biosciences,4,757,1969246.94,76
+2023-12-01,Aveltra,Medora Biosciences,5,205,542927.86,23
+2023-12-01,Aveltra,Medora Biosciences,6,956,2463225.86,107
+2023-12-01,Aveltra,Medora Biosciences,7,810,2077096.46,127
+2023-12-01,Aveltra,Medora Biosciences,8,819,2141233.98,89
+2023-12-01,Aveltra,Medora Biosciences,9,240,636469.56,30
+2023-12-01,Aveltra,Medora Biosciences,10,542,1429115.3,63
+2024-01-01,Aveltra,Medora Biosciences,1,749,1941270.27,93
+2024-01-01,Aveltra,Medora Biosciences,2,491,1291612.95,75
+2024-01-01,Aveltra,Medora Biosciences,3,787,2054334.31,90
+2024-01-01,Aveltra,Medora Biosciences,4,662,1715049.03,95
+2024-01-01,Aveltra,Medora Biosciences,5,217,557008.02,34
+2024-01-01,Aveltra,Medora Biosciences,6,887,2314837.0,104
+2024-01-01,Aveltra,Medora Biosciences,7,754,1936746.87,103
+2024-01-01,Aveltra,Medora Biosciences,8,777,2010379.04,90
+2024-01-01,Aveltra,Medora Biosciences,9,234,604242.92,36
+2024-01-01,Aveltra,Medora Biosciences,10,492,1286072.34,67
+2024-02-01,Aveltra,Medora Biosciences,1,770,2027803.49,116
+2024-02-01,Aveltra,Medora Biosciences,2,509,1326027.3,81
+2024-02-01,Aveltra,Medora Biosciences,3,823,2182037.15,125
+2024-02-01,Aveltra,Medora Biosciences,4,660,1738121.65,72
+2024-02-01,Aveltra,Medora Biosciences,5,211,548014.79,30
+2024-02-01,Aveltra,Medora Biosciences,6,879,2321486.54,114
+2024-02-01,Aveltra,Medora Biosciences,7,753,1992947.67,113
+2024-02-01,Aveltra,Medora Biosciences,8,721,1902000.84,92
+2024-02-01,Aveltra,Medora Biosciences,9,249,657745.37,34
+2024-02-01,Aveltra,Medora Biosciences,10,520,1363474.32,78
+2024-03-01,Aveltra,Medora Biosciences,1,695,1818383.77,95
+2024-03-01,Aveltra,Medora Biosciences,2,491,1279106.62,53
+2024-03-01,Aveltra,Medora Biosciences,3,832,2120725.77,107
+2024-03-01,Aveltra,Medora Biosciences,4,665,1761252.62,85
+2024-03-01,Aveltra,Medora Biosciences,5,209,547530.77,31
+2024-03-01,Aveltra,Medora Biosciences,6,838,2159529.94,123
+2024-03-01,Aveltra,Medora Biosciences,7,747,1964966.2,91
+2024-03-01,Aveltra,Medora Biosciences,8,740,1942508.79,103
+2024-03-01,Aveltra,Medora Biosciences,9,245,632857.29,26
+2024-03-01,Aveltra,Medora Biosciences,10,466,1220894.56,61
+2024-04-01,Aveltra,Medora Biosciences,1,747,1957957.51,79
+2024-04-01,Aveltra,Medora Biosciences,2,506,1317643.16,71
+2024-04-01,Aveltra,Medora Biosciences,3,838,2195395.63,121
+2024-04-01,Aveltra,Medora Biosciences,4,707,1845785.2,109
+2024-04-01,Aveltra,Medora Biosciences,5,207,545240.03,22
+2024-04-01,Aveltra,Medora Biosciences,6,907,2335441.4,132
+2024-04-01,Aveltra,Medora Biosciences,7,720,1869500.2,101
+2024-04-01,Aveltra,Medora Biosciences,8,753,1942493.64,113
+2024-04-01,Aveltra,Medora Biosciences,9,219,564163.79,34
+2024-04-01,Aveltra,Medora Biosciences,10,509,1342858.46,51
+2024-05-01,Aveltra,Medora Biosciences,1,745,1954970.68,95
+2024-05-01,Aveltra,Medora Biosciences,2,505,1330035.81,74
+2024-05-01,Aveltra,Medora Biosciences,3,796,2097523.82,100
+2024-05-01,Aveltra,Medora Biosciences,4,660,1736133.34,80
+2024-05-01,Aveltra,Medora Biosciences,5,200,514584.72,25
+2024-05-01,Aveltra,Medora Biosciences,6,887,2337333.73,95
+2024-05-01,Aveltra,Medora Biosciences,7,785,2061411.02,82
+2024-05-01,Aveltra,Medora Biosciences,8,766,1994809.51,120
+2024-05-01,Aveltra,Medora Biosciences,9,224,588973.83,31
+2024-05-01,Aveltra,Medora Biosciences,10,476,1267927.69,66
+2024-06-01,Aveltra,Medora Biosciences,1,793,2075402.67,125
+2024-06-01,Aveltra,Medora Biosciences,2,486,1246817.12,52
+2024-06-01,Aveltra,Medora Biosciences,3,903,2355378.76,90
+2024-06-01,Aveltra,Medora Biosciences,4,697,1849464.28,86
+2024-06-01,Aveltra,Medora Biosciences,5,206,538148.56,21
+2024-06-01,Aveltra,Medora Biosciences,6,927,2437509.64,108
+2024-06-01,Aveltra,Medora Biosciences,7,753,2004376.74,94
+2024-06-01,Aveltra,Medora Biosciences,8,742,1956510.65,76
+2024-06-01,Aveltra,Medora Biosciences,9,238,624496.73,32
+2024-06-01,Aveltra,Medora Biosciences,10,495,1314909.62,78
+2024-07-01,Aveltra,Medora Biosciences,1,772,2037753.24,85
+2024-07-01,Aveltra,Medora Biosciences,2,500,1290588.14,68
+2024-07-01,Aveltra,Medora Biosciences,3,888,2333203.75,114
+2024-07-01,Aveltra,Medora Biosciences,4,717,1910662.2,101
+2024-07-01,Aveltra,Medora Biosciences,5,211,551007.17,25
+2024-07-01,Aveltra,Medora Biosciences,6,1006,2608841.65,155
+2024-07-01,Aveltra,Medora Biosciences,7,778,2080557.57,91
+2024-07-01,Aveltra,Medora Biosciences,8,801,2128318.21,110
+2024-07-01,Aveltra,Medora Biosciences,9,254,649688.71,34
+2024-07-01,Aveltra,Medora Biosciences,10,550,1434247.47,62
+2024-08-01,Aveltra,Medora Biosciences,1,795,2041840.36,83
+2024-08-01,Aveltra,Medora Biosciences,2,504,1311231.54,69
+2024-08-01,Aveltra,Medora Biosciences,3,897,2319766.34,98
+2024-08-01,Aveltra,Medora Biosciences,4,735,1913108.7,95
+2024-08-01,Aveltra,Medora Biosciences,5,232,615649.22,30
+2024-08-01,Aveltra,Medora Biosciences,6,985,2618849.8,137
+2024-08-01,Aveltra,Medora Biosciences,7,782,2027406.49,107
+2024-08-01,Aveltra,Medora Biosciences,8,810,2123165.92,104
+2024-08-01,Aveltra,Medora Biosciences,9,233,606674.12,24
+2024-08-01,Aveltra,Medora Biosciences,10,521,1401234.36,55
+2024-09-01,Aveltra,Medora Biosciences,1,765,2019025.97,96
+2024-09-01,Aveltra,Medora Biosciences,2,479,1251635.36,73
+2024-09-01,Aveltra,Medora Biosciences,3,908,2382077.02,133
+2024-09-01,Aveltra,Medora Biosciences,4,727,1890806.76,103
+2024-09-01,Aveltra,Medora Biosciences,5,217,572053.62,22
+2024-09-01,Aveltra,Medora Biosciences,6,998,2599138.37,140
+2024-09-01,Aveltra,Medora Biosciences,7,808,2106896.74,104
+2024-09-01,Aveltra,Medora Biosciences,8,809,2130760.45,126
+2024-09-01,Aveltra,Medora Biosciences,9,255,665889.59,38
+2024-09-01,Aveltra,Medora Biosciences,10,487,1280227.57,76
+2024-10-01,Aveltra,Medora Biosciences,1,842,2212180.84,111
+2024-10-01,Aveltra,Medora Biosciences,2,566,1462567.93,67
+2024-10-01,Aveltra,Medora Biosciences,3,920,2384111.21,99
+2024-10-01,Aveltra,Medora Biosciences,4,761,1998019.64,92
+2024-10-01,Aveltra,Medora Biosciences,5,229,598270.86,25
+2024-10-01,Aveltra,Medora Biosciences,6,981,2598565.78,109
+2024-10-01,Aveltra,Medora Biosciences,7,763,1956491.07,95
+2024-10-01,Aveltra,Medora Biosciences,8,767,2005298.61,90
+2024-10-01,Aveltra,Medora Biosciences,9,239,620691.65,37
+2024-10-01,Aveltra,Medora Biosciences,10,507,1328988.96,61
+2024-11-01,Aveltra,Medora Biosciences,1,777,2050758.36,109
+2024-11-01,Aveltra,Medora Biosciences,2,471,1218303.83,48
+2024-11-01,Aveltra,Medora Biosciences,3,836,2188237.27,106
+2024-11-01,Aveltra,Medora Biosciences,4,722,1892957.09,105
+2024-11-01,Aveltra,Medora Biosciences,5,208,553860.46,29
+2024-11-01,Aveltra,Medora Biosciences,6,938,2453439.31,145
+2024-11-01,Aveltra,Medora Biosciences,7,828,2188623.72,114
+2024-11-01,Aveltra,Medora Biosciences,8,796,2065695.54,94
+2024-11-01,Aveltra,Medora Biosciences,9,238,618274.53,36
+2024-11-01,Aveltra,Medora Biosciences,10,513,1351670.54,78
+2024-12-01,Aveltra,Medora Biosciences,1,839,2197869.74,133
+2024-12-01,Aveltra,Medora Biosciences,2,471,1245086.45,69
+2024-12-01,Aveltra,Medora Biosciences,3,802,2063748.99,111
+2024-12-01,Aveltra,Medora Biosciences,4,731,1895448.61,109
+2024-12-01,Aveltra,Medora Biosciences,5,207,535963.02,24
+2024-12-01,Aveltra,Medora Biosciences,6,956,2517593.09,106
+2024-12-01,Aveltra,Medora Biosciences,7,758,1995976.89,118
+2024-12-01,Aveltra,Medora Biosciences,8,769,1995532.25,100
+2024-12-01,Aveltra,Medora Biosciences,9,235,618556.93,25
+2024-12-01,Aveltra,Medora Biosciences,10,511,1327901.29,66
+2023-01-01,Nodaxin,Kestrel Health,1,546,969165.95,59
+2023-01-01,Nodaxin,Kestrel Health,2,317,561123.83,41
+2023-01-01,Nodaxin,Kestrel Health,3,562,1009113.79,67
+2023-01-01,Nodaxin,Kestrel Health,4,467,831281.19,48
+2023-01-01,Nodaxin,Kestrel Health,5,145,255414.38,16
+2023-01-01,Nodaxin,Kestrel Health,6,641,1151809.64,70
+2023-01-01,Nodaxin,Kestrel Health,7,510,903776.53,77
+2023-01-01,Nodaxin,Kestrel Health,8,533,940596.21,53
+2023-01-01,Nodaxin,Kestrel Health,9,169,294690.87,20
+2023-01-01,Nodaxin,Kestrel Health,10,339,613817.65,37
+2023-02-01,Nodaxin,Kestrel Health,1,512,902345.02,81
+2023-02-01,Nodaxin,Kestrel Health,2,316,560971.35,40
+2023-02-01,Nodaxin,Kestrel Health,3,563,1005099.2,86
+2023-02-01,Nodaxin,Kestrel Health,4,503,886846.5,57
+2023-02-01,Nodaxin,Kestrel Health,5,145,257827.34,20
+2023-02-01,Nodaxin,Kestrel Health,6,659,1135150.96,85
+2023-02-01,Nodaxin,Kestrel Health,7,538,979085.55,56
+2023-02-01,Nodaxin,Kestrel Health,8,528,927923.17,65
+2023-02-01,Nodaxin,Kestrel Health,9,172,310972.4,25
+2023-02-01,Nodaxin,Kestrel Health,10,353,636160.57,38
+2023-03-01,Nodaxin,Kestrel Health,1,533,953813.78,70
+2023-03-01,Nodaxin,Kestrel Health,2,347,625599.54,40
+2023-03-01,Nodaxin,Kestrel Health,3,600,1058007.09,87
+2023-03-01,Nodaxin,Kestrel Health,4,479,845730.48,56
+2023-03-01,Nodaxin,Kestrel Health,5,151,268776.28,19
+2023-03-01,Nodaxin,Kestrel Health,6,630,1119041.61,88
+2023-03-01,Nodaxin,Kestrel Health,7,543,970327.33,85
+2023-03-01,Nodaxin,Kestrel Health,8,495,886892.53,59
+2023-03-01,Nodaxin,Kestrel Health,9,176,309027.49,20
+2023-03-01,Nodaxin,Kestrel Health,10,353,639693.34,46
+2023-04-01,Nodaxin,Kestrel Health,1,540,959643.27,62
+2023-04-01,Nodaxin,Kestrel Health,2,330,592587.52,40
+2023-04-01,Nodaxin,Kestrel Health,3,589,1058440.4,62
+2023-04-01,Nodaxin,Kestrel Health,4,481,858658.74,74
+2023-04-01,Nodaxin,Kestrel Health,5,142,253354.0,16
+2023-04-01,Nodaxin,Kestrel Health,6,602,1081249.12,61
+2023-04-01,Nodaxin,Kestrel Health,7,514,924735.72,71
+2023-04-01,Nodaxin,Kestrel Health,8,549,977579.2,62
+2023-04-01,Nodaxin,Kestrel Health,9,163,285865.35,22
+2023-04-01,Nodaxin,Kestrel Health,10,367,651508.83,40
+2023-05-01,Nodaxin,Kestrel Health,1,488,868909.46,57
+2023-05-01,Nodaxin,Kestrel Health,2,345,618948.0,53
+2023-05-01,Nodaxin,Kestrel Health,3,582,1028737.12,85
+2023-05-01,Nodaxin,Kestrel Health,4,489,878060.85,65
+2023-05-01,Nodaxin,Kestrel Health,5,155,276243.73,16
+2023-05-01,Nodaxin,Kestrel Health,6,632,1120867.0,84
+2023-05-01,Nodaxin,Kestrel Health,7,586,1035249.39,64
+2023-05-01,Nodaxin,Kestrel Health,8,557,993877.17,70
+2023-05-01,Nodaxin,Kestrel Health,9,171,303141.89,21
+2023-05-01,Nodaxin,Kestrel Health,10,332,585946.79,48
+2023-06-01,Nodaxin,Kestrel Health,1,554,989923.4,82
+2023-06-01,Nodaxin,Kestrel Health,2,339,606494.49,45
+2023-06-01,Nodaxin,Kestrel Health,3,620,1096436.09,96
+2023-06-01,Nodaxin,Kestrel Health,4,479,837728.7,56
+2023-06-01,Nodaxin,Kestrel Health,5,148,265081.07,23
+2023-06-01,Nodaxin,Kestrel Health,6,646,1146381.62,71
+2023-06-01,Nodaxin,Kestrel Health,7,495,878110.75,58
+2023-06-01,Nodaxin,Kestrel Health,8,548,970850.58,57
+2023-06-01,Nodaxin,Kestrel Health,9,162,281397.03,21
+2023-06-01,Nodaxin,Kestrel Health,10,361,637235.25,51
+2023-07-01,Nodaxin,Kestrel Health,1,556,982726.7,83
+2023-07-01,Nodaxin,Kestrel Health,2,355,631339.45,45
+2023-07-01,Nodaxin,Kestrel Health,3,595,1058308.25,86
+2023-07-01,Nodaxin,Kestrel Health,4,497,867924.01,65
+2023-07-01,Nodaxin,Kestrel Health,5,149,265932.97,23
+2023-07-01,Nodaxin,Kestrel Health,6,651,1172109.4,78
+2023-07-01,Nodaxin,Kestrel Health,7,507,891210.95,74
+2023-07-01,Nodaxin,Kestrel Health,8,571,1010251.91,82
+2023-07-01,Nodaxin,Kestrel Health,9,179,320500.42,19
+2023-07-01,Nodaxin,Kestrel Health,10,359,630584.36,53
+2023-08-01,Nodaxin,Kestrel Health,1,540,945890.94,70
+2023-08-01,Nodaxin,Kestrel Health,2,330,592826.89,44
+2023-08-01,Nodaxin,Kestrel Health,3,595,1059222.73,85
+2023-08-01,Nodaxin,Kestrel Health,4,493,870261.61,75
+2023-08-01,Nodaxin,Kestrel Health,5,157,273981.36,22
+2023-08-01,Nodaxin,Kestrel Health,6,607,1075627.09,62
+2023-08-01,Nodaxin,Kestrel Health,7,507,902682.15,71
+2023-08-01,Nodaxin,Kestrel Health,8,536,937499.74,85
+2023-08-01,Nodaxin,Kestrel Health,9,158,282762.93,22
+2023-08-01,Nodaxin,Kestrel Health,10,377,669461.36,55
+2023-09-01,Nodaxin,Kestrel Health,1,524,938620.58,68
+2023-09-01,Nodaxin,Kestrel Health,2,341,610616.86,45
+2023-09-01,Nodaxin,Kestrel Health,3,548,980381.91,62
+2023-09-01,Nodaxin,Kestrel Health,4,451,794337.12,57
+2023-09-01,Nodaxin,Kestrel Health,5,143,255376.37,20
+2023-09-01,Nodaxin,Kestrel Health,6,609,1070501.63,83
+2023-09-01,Nodaxin,Kestrel Health,7,501,899128.26,69
+2023-09-01,Nodaxin,Kestrel Health,8,565,990800.76,62
+2023-09-01,Nodaxin,Kestrel Health,9,151,269842.15,22
+2023-09-01,Nodaxin,Kestrel Health,10,348,613263.78,36
+2023-10-01,Nodaxin,Kestrel Health,1,448,789730.56,45
+2023-10-01,Nodaxin,Kestrel Health,2,333,594357.26,46
+2023-10-01,Nodaxin,Kestrel Health,3,521,929315.38,64
+2023-10-01,Nodaxin,Kestrel Health,4,478,853356.15,67
+2023-10-01,Nodaxin,Kestrel Health,5,131,229589.67,17
+2023-10-01,Nodaxin,Kestrel Health,6,595,1069054.42,78
+2023-10-01,Nodaxin,Kestrel Health,7,511,902866.97,79
+2023-10-01,Nodaxin,Kestrel Health,8,460,831924.33,61
+2023-10-01,Nodaxin,Kestrel Health,9,152,271157.29,23
+2023-10-01,Nodaxin,Kestrel Health,10,348,616831.07,54
+2023-11-01,Nodaxin,Kestrel Health,1,477,839688.21,50
+2023-11-01,Nodaxin,Kestrel Health,2,322,565168.57,51
+2023-11-01,Nodaxin,Kestrel Health,3,507,915126.02,63
+2023-11-01,Nodaxin,Kestrel Health,4,440,779132.15,60
+2023-11-01,Nodaxin,Kestrel Health,5,134,235235.42,17
+2023-11-01,Nodaxin,Kestrel Health,6,564,1002610.12,73
+2023-11-01,Nodaxin,Kestrel Health,7,473,826225.64,58
+2023-11-01,Nodaxin,Kestrel Health,8,502,897124.2,72
+2023-11-01,Nodaxin,Kestrel Health,9,152,267515.58,19
+2023-11-01,Nodaxin,Kestrel Health,10,304,560169.04,30
+2023-12-01,Nodaxin,Kestrel Health,1,483,866199.66,76
+2023-12-01,Nodaxin,Kestrel Health,2,290,515076.84,45
+2023-12-01,Nodaxin,Kestrel Health,3,538,948544.54,80
+2023-12-01,Nodaxin,Kestrel Health,4,383,683257.39,45
+2023-12-01,Nodaxin,Kestrel Health,5,131,230682.1,13
+2023-12-01,Nodaxin,Kestrel Health,6,582,1030673.86,59
+2023-12-01,Nodaxin,Kestrel Health,7,467,823684.79,73
+2023-12-01,Nodaxin,Kestrel Health,8,508,902437.63,52
+2023-12-01,Nodaxin,Kestrel Health,9,148,261655.23,16
+2023-12-01,Nodaxin,Kestrel Health,10,309,545064.49,48
+2024-01-01,Nodaxin,Kestrel Health,1,439,782054.23,69
+2024-01-01,Nodaxin,Kestrel Health,2,292,516692.72,34
+2024-01-01,Nodaxin,Kestrel Health,3,513,889872.99,53
+2024-01-01,Nodaxin,Kestrel Health,4,452,800155.19,59
+2024-01-01,Nodaxin,Kestrel Health,5,123,220175.77,19
+2024-01-01,Nodaxin,Kestrel Health,6,575,1000303.61,82
+2024-01-01,Nodaxin,Kestrel Health,7,461,818761.03,53
+2024-01-01,Nodaxin,Kestrel Health,8,473,852357.19,51
+2024-01-01,Nodaxin,Kestrel Health,9,149,266106.73,17
+2024-01-01,Nodaxin,Kestrel Health,10,297,527669.11,35
+2024-02-01,Nodaxin,Kestrel Health,1,447,790727.34,65
+2024-02-01,Nodaxin,Kestrel Health,2,283,506857.61,38
+2024-02-01,Nodaxin,Kestrel Health,3,495,890903.47,51
+2024-02-01,Nodaxin,Kestrel Health,4,441,782238.13,65
+2024-02-01,Nodaxin,Kestrel Health,5,125,222495.17,18
+2024-02-01,Nodaxin,Kestrel Health,6,539,952759.36,66
+2024-02-01,Nodaxin,Kestrel Health,7,437,765987.9,65
+2024-02-01,Nodaxin,Kestrel Health,8,476,828421.89,65
+2024-02-01,Nodaxin,Kestrel Health,9,146,260857.67,17
+2024-02-01,Nodaxin,Kestrel Health,10,287,500366.86,40
+2024-03-01,Nodaxin,Kestrel Health,1,476,852544.17,70
+2024-03-01,Nodaxin,Kestrel Health,2,300,528630.57,34
+2024-03-01,Nodaxin,Kestrel Health,3,470,829118.95,56
+2024-03-01,Nodaxin,Kestrel Health,4,372,667538.8,55
+2024-03-01,Nodaxin,Kestrel Health,5,126,224264.39,17
+2024-03-01,Nodaxin,Kestrel Health,6,567,1011967.87,64
+2024-03-01,Nodaxin,Kestrel Health,7,447,780969.83,67
+2024-03-01,Nodaxin,Kestrel Health,8,466,825498.61,47
+2024-03-01,Nodaxin,Kestrel Health,9,141,249898.52,17
+2024-03-01,Nodaxin,Kestrel Health,10,311,554538.12,48
+2024-04-01,Nodaxin,Kestrel Health,1,467,816266.61,61
+2024-04-01,Nodaxin,Kestrel Health,2,305,548437.3,44
+2024-04-01,Nodaxin,Kestrel Health,3,512,905919.03,73
+2024-04-01,Nodaxin,Kestrel Health,4,424,756534.21,42
+2024-04-01,Nodaxin,Kestrel Health,5,128,226665.94,19
+2024-04-01,Nodaxin,Kestrel Health,6,553,998297.82,72
+2024-04-01,Nodaxin,Kestrel Health,7,455,812968.84,58
+2024-04-01,Nodaxin,Kestrel Health,8,470,825982.08,66
+2024-04-01,Nodaxin,Kestrel Health,9,151,267755.4,17
+2024-04-01,Nodaxin,Kestrel Health,10,288,520231.81,39
+2024-05-01,Nodaxin,Kestrel Health,1,467,820219.96,47
+2024-05-01,Nodaxin,Kestrel Health,2,280,509706.32,34
+2024-05-01,Nodaxin,Kestrel Health,3,502,889042.55,59
+2024-05-01,Nodaxin,Kestrel Health,4,415,734031.25,57
+2024-05-01,Nodaxin,Kestrel Health,5,138,241786.69,18
+2024-05-01,Nodaxin,Kestrel Health,6,599,1056419.78,90
+2024-05-01,Nodaxin,Kestrel Health,7,426,756502.82,64
+2024-05-01,Nodaxin,Kestrel Health,8,483,874393.42,56
+2024-05-01,Nodaxin,Kestrel Health,9,149,266070.88,19
+2024-05-01,Nodaxin,Kestrel Health,10,311,561693.74,45
+2024-06-01,Nodaxin,Kestrel Health,1,464,808222.12,65
+2024-06-01,Nodaxin,Kestrel Health,2,299,535701.37,35
+2024-06-01,Nodaxin,Kestrel Health,3,492,868008.22,59
+2024-06-01,Nodaxin,Kestrel Health,4,405,725290.97,42
+2024-06-01,Nodaxin,Kestrel Health,5,134,233931.47,19
+2024-06-01,Nodaxin,Kestrel Health,6,559,986674.56,81
+2024-06-01,Nodaxin,Kestrel Health,7,467,834313.76,61
+2024-06-01,Nodaxin,Kestrel Health,8,495,870929.74,50
+2024-06-01,Nodaxin,Kestrel Health,9,140,248998.7,17
+2024-06-01,Nodaxin,Kestrel Health,10,310,548796.67,48
+2024-07-01,Nodaxin,Kestrel Health,1,496,877272.8,62
+2024-07-01,Nodaxin,Kestrel Health,2,298,530573.75,38
+2024-07-01,Nodaxin,Kestrel Health,3,549,967641.67,54
+2024-07-01,Nodaxin,Kestrel Health,4,425,761544.66,60
+2024-07-01,Nodaxin,Kestrel Health,5,128,228790.28,13
+2024-07-01,Nodaxin,Kestrel Health,6,550,961864.18,63
+2024-07-01,Nodaxin,Kestrel Health,7,477,840175.14,51
+2024-07-01,Nodaxin,Kestrel Health,8,510,913621.08,58
+2024-07-01,Nodaxin,Kestrel Health,9,143,255214.39,19
+2024-07-01,Nodaxin,Kestrel Health,10,300,532327.91,37
+2024-08-01,Nodaxin,Kestrel Health,1,436,772346.22,66
+2024-08-01,Nodaxin,Kestrel Health,2,296,528494.01,37
+2024-08-01,Nodaxin,Kestrel Health,3,487,855078.43,66
+2024-08-01,Nodaxin,Kestrel Health,4,413,729899.87,44
+2024-08-01,Nodaxin,Kestrel Health,5,131,229314.78,16
+2024-08-01,Nodaxin,Kestrel Health,6,543,959600.41,59
+2024-08-01,Nodaxin,Kestrel Health,7,443,781952.26,56
+2024-08-01,Nodaxin,Kestrel Health,8,480,860818.89,74
+2024-08-01,Nodaxin,Kestrel Health,9,140,247140.75,17
+2024-08-01,Nodaxin,Kestrel Health,10,291,533619.87,34
+2024-09-01,Nodaxin,Kestrel Health,1,475,845785.1,66
+2024-09-01,Nodaxin,Kestrel Health,2,277,501280.89,32
+2024-09-01,Nodaxin,Kestrel Health,3,503,879656.99,54
+2024-09-01,Nodaxin,Kestrel Health,4,401,723972.5,45
+2024-09-01,Nodaxin,Kestrel Health,5,122,217385.5,17
+2024-09-01,Nodaxin,Kestrel Health,6,568,1018910.82,73
+2024-09-01,Nodaxin,Kestrel Health,7,426,748414.74,48
+2024-09-01,Nodaxin,Kestrel Health,8,493,875798.07,72
+2024-09-01,Nodaxin,Kestrel Health,9,137,247837.63,19
+2024-09-01,Nodaxin,Kestrel Health,10,262,464158.33,30
+2024-10-01,Nodaxin,Kestrel Health,1,416,724373.6,53
+2024-10-01,Nodaxin,Kestrel Health,2,277,484424.27,35
+2024-10-01,Nodaxin,Kestrel Health,3,488,869114.15,56
+2024-10-01,Nodaxin,Kestrel Health,4,431,770205.82,63
+2024-10-01,Nodaxin,Kestrel Health,5,128,226799.17,13
+2024-10-01,Nodaxin,Kestrel Health,6,529,943591.9,71
+2024-10-01,Nodaxin,Kestrel Health,7,436,775472.61,44
+2024-10-01,Nodaxin,Kestrel Health,8,436,768808.06,49
+2024-10-01,Nodaxin,Kestrel Health,9,146,262916.9,14
+2024-10-01,Nodaxin,Kestrel Health,10,261,456288.92,27
+2024-11-01,Nodaxin,Kestrel Health,1,395,693567.84,60
+2024-11-01,Nodaxin,Kestrel Health,2,269,479556.73,28
+2024-11-01,Nodaxin,Kestrel Health,3,439,778812.29,66
+2024-11-01,Nodaxin,Kestrel Health,4,363,629647.97,53
+2024-11-01,Nodaxin,Kestrel Health,5,118,213654.97,14
+2024-11-01,Nodaxin,Kestrel Health,6,499,884448.49,64
+2024-11-01,Nodaxin,Kestrel Health,7,426,759961.49,47
+2024-11-01,Nodaxin,Kestrel Health,8,425,756724.92,46
+2024-11-01,Nodaxin,Kestrel Health,9,129,231289.08,16
+2024-11-01,Nodaxin,Kestrel Health,10,286,510324.78,33
+2024-12-01,Nodaxin,Kestrel Health,1,406,719773.26,42
+2024-12-01,Nodaxin,Kestrel Health,2,260,460477.97,32
+2024-12-01,Nodaxin,Kestrel Health,3,445,793742.47,53
+2024-12-01,Nodaxin,Kestrel Health,4,366,655022.2,46
+2024-12-01,Nodaxin,Kestrel Health,5,114,202629.97,11
+2024-12-01,Nodaxin,Kestrel Health,6,489,865874.73,64
+2024-12-01,Nodaxin,Kestrel Health,7,395,702645.84,46
+2024-12-01,Nodaxin,Kestrel Health,8,405,712704.99,52
+2024-12-01,Nodaxin,Kestrel Health,9,128,222585.37,16
+2024-12-01,Nodaxin,Kestrel Health,10,268,474538.06,27

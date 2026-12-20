@@ -1,0 +1,11 @@
+region_id,median_income_usd,pct_uninsured,deprivation_index,urbanicity
+1,74015,5.5,0.26,Urban
+2,68315,9.1,0.47,Urban
+3,60032,3.7,0.14,Suburban
+4,92777,12.1,0.22,Urban
+5,86388,9.9,0.65,Suburban
+6,80330,11.3,0.7,Suburban
+7,69706,6.9,0.87,Rural
+8,88201,13.7,0.36,Suburban
+9,75998,12.8,0.4,Urban
+10,71510,11.6,0.48,Rural
