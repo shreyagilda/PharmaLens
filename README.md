@@ -1,4 +1,4 @@
-# PharmaLens — Healthcare Intelligence & Commercial Analytics Platform
+# PharmaLens - Healthcare Intelligence & Commercial Analytics Platform
 
 A portfolio-grade pharmaceutical commercial analytics application: synthetic healthcare and commercial data → DuckDB → analytical SQL/Python services → FastAPI → React dashboard. Built to demonstrate brand-strategy analytics skills (patient cohorts, journeys, persistence, adherence, market share, scenario forecasting, data quality).
 
