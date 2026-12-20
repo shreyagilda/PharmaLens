@@ -89,6 +89,24 @@ How many patients initiated treatment last quarter? · Which therapy has better 
 ## Screenshots
 Run the app and save captures into `docs/screenshots/` (Overview, Patient Intelligence, Treatment, Forecasting, Data Explorer, AI Insights), then reference them here.
 
+## Screenshots
+
+### Executive Overview
+![Executive Overview](screenshots/Screenshot%20(1).png)
+![Executive Overview - Trends](screenshots/Screenshot%20(2).png)
+
+### Patient Intelligence
+![Patient Intelligence](screenshots/Screenshot%20(4).png)
+
+### Market Intelligence
+![Market Intelligence](screenshots/Screenshot%20(5).png)
+
+### Data Explorer
+![Data Explorer](screenshots/Screenshot%20(6).png)
+
+### AI Insights
+![AI Insights](screenshots/Screenshot%20(7).png)
+
 ## Limitations
 - Synthetic data: relationships are plausible but not clinically validated; two demonstration indications only.
 - 24-month window is left-censored: pre-2023 history is unobserved, so early-2023 active counts ramp up and "existing patients" are identified from initiation events dated before 2023.
